@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Raw OOS Results — Pair Selection Results{% endblock %}
+{% block content %}
+<h1 class="page-title">Raw out-of-sample results</h1>
+
+<div class="alert alert-warn">
+  <strong>Audit view:</strong> this is the complete pair-level backtest output (truncated for the browser). It is intended for auditability and spot checks.
+  Most readers should start with <a href="{{ url_for('methods') }}">Methods</a>, <a href="{{ url_for('pairs') }}">Top Pairs</a>, and
+  <a href="{{ url_for('pair_explorer') }}">Pair Explorer</a> for narrative context.
+</div>
+
+<div class="how-read">
+  <h3>Key columns</h3>
+  <ul class="muted" style="margin:0;padding-left:1.2rem">
+    <li><strong>total_return</strong> — cumulative strategy return over OOS.</li>
+    <li><strong>sharpe</strong> — risk-adjusted performance (not annualized unless noted elsewhere).</li>
+    <li><strong>max_drawdown</strong> — worst drawdown of the equity curve.</li>
+    <li><strong>hit_rate</strong> — fraction of winning trades.</li>
+    <li><strong>n_trades</strong> — completed round trips.</li>
+  </ul>
+</div>
+
+<p class="muted">Sorted by Sharpe (descending). {{ total_rows }} pair-method rows in file.</p>
+
+{% if not rows %}
+<p class="alert">No OOS results loaded. Run <code>python main.py</code> to generate <code>oos_results_all_methods.csv</code>.</p>
+{% else %}
+<div class="table-wrap">
+  <table class="data-table">
+    <thead>
+      <tr>{% for c in columns %}<th>{{ c }}</th>{% endfor %}</tr>
+    </thead>
+    <tbody>
+      {% for row in rows %}
+      <tr>{% for c in columns %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% if table_truncated %}
+<p class="small muted">Showing top {{ rows|length }} rows by Sharpe. Full results: <code>results/tables/oos_results_all_methods.csv</code>.</p>
+{% endif %}
+{% endif %}
+{% endblock %}

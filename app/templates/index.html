@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — ML Pair Trading Strategy Lab{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1 class="hero-title">ML Pair Trading Strategy Lab</h1>
+  <p class="hero-sub">
+    This project asks whether machine learning can improve pair selection for a mean-reversion trading strategy.
+  </p>
+  <p class="muted hero-period">Out-of-sample window: <strong>{{ oos_period_label }}</strong></p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="{{ url_for('pair_explorer') }}">Open Pair Explorer</a>
+    <a class="btn btn-ghost" href="{{ url_for('methods') }}">How methods compare</a>
+  </div>
+</section>
+
+<div class="explain-box">
+  <h3>What you are looking at</h3>
+  <p class="muted" style="margin:0">
+    Saved CSV summaries from a full research pipeline: ETF universes, pair screens, ML ranking, and the same
+    z-score spread backtest for every pair. The dashboard does not refit models or rerun the pipeline—it only loads disk outputs.
+  </p>
+</div>
+
+<h2 class="section-heading-main" style="margin-top:2rem">Strategy pipeline</h2>
+<p class="muted section-sub">Three steps from raw prices to OOS metrics.</p>
+<div class="pipeline-grid">
+  <div class="pipeline-step">
+    <span class="step-num">1</span>
+    <h3>Build ETF universes</h3>
+    <p>Stocks are grouped by sector ETFs so pairs compete within economically similar peers.</p>
+  </div>
+  <div class="pipeline-step">
+    <span class="step-num">2</span>
+    <h3>Select tradable pairs</h3>
+    <p>Baselines and ML rank candidates using correlation, distance, cointegration, half-life, and engineered features.</p>
+  </div>
+  <div class="pipeline-step">
+    <span class="step-num">3</span>
+    <h3>Backtest spread reversion</h3>
+    <p>The same entry/exit z-score rule is applied so differences come mainly from <em>which</em> pairs you trade.</p>
+  </div>
+</div>
+
+<h2 class="section-heading-main">Key results (OOS averages)</h2>
+<div class="metric-grid">
+  <div class="metric-card">
+    <span class="metric-label">ML avg Sharpe</span>
+    <p class="metric-value accent">{% if ml_sharpe is not none %}{{ "%.2f"|format(ml_sharpe) }}{% else %}—{% endif %}</p>
+  </div>
+  <div class="metric-card">
+    <span class="metric-label">Best baseline avg Sharpe</span>
+    <p class="metric-value">
+      {% if best_baseline_sharpe is not none %}
+        {{ best_baseline_name }} · {{ "%.2f"|format(best_baseline_sharpe) }}
+      {% else %}
+        —
+      {% endif %}
+    </p>
+  </div>
+  <div class="metric-card">
+    <span class="metric-label">ML vs best baseline</span>
+    <p class="metric-value {% if ml_vs_baseline is not none and ml_vs_baseline > 0 %}positive{% elif ml_vs_baseline is not none and ml_vs_baseline < 0 %}negative{% endif %}">
+      {% if ml_vs_baseline is not none %}
+        {{ "%+.2f"|format(ml_vs_baseline) }}
+      {% else %}
+        —
+      {% endif %}
+    </p>
+  </div>
+  <div class="metric-card">
+    <span class="metric-label">OOS period</span>
+    <p class="metric-value small" style="font-size:0.95rem;font-weight:600">{{ oos_period_label }}</p>
+  </div>
+</div>
+
+<div class="why-box">
+  <h3>Why it matters</h3>
+  <p class="muted" style="margin:0">
+    The goal is <strong>not</strong> to predict stock direction. The model tries to identify pairs whose <em>relative spread</em>
+    is more likely to mean-revert under a fixed trading rule—so we can ask whether smarter pair selection improves risk-adjusted returns.
+  </p>
+</div>
+
+<h2 class="section-heading-main">Method-level view</h2>
+<p class="muted section-sub">Compare average Sharpe and the return vs. drawdown tradeoff across selection methods.</p>
+<div class="chart-stack">
+  <div>
+    <p class="chart-note">Sharpe compares average return to volatility. Higher is better.</p>
+    {% if chart_method_sharpe %}
+    <div class="chart-card wide">{{ chart_method_sharpe|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Run <code>python main.py</code> first to generate <code>final_method_comparison.csv</code> and charts.</p>
+    {% endif %}
+  </div>
+  <div>
+    <p class="chart-note">This chart maps average return against average max drawdown across methods; compare risk and reward together.</p>
+    {% if chart_return_dd %}
+    <div class="chart-card wide">{{ chart_return_dd|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Run <code>python main.py</code> first to build method-level aggregates for the scatter chart.</p>
+    {% endif %}
+  </div>
+</div>
+
+<p class="key-result dark-callout">
+  <strong>Headline:</strong> best method by average OOS Sharpe is <strong>{{ best_method or "—" }}</strong>
+  (see the <a href="{{ url_for('methods') }}">Methods</a> page for definitions and per-method charts).
+  Use <a href="{{ url_for('pair_explorer') }}">Pair Explorer</a> to inspect prices, z-scores, and simulated trades for individual pairs.
+</p>
+
+<section class="prose">
+  <h2>Where to go next</h2>
+  <p>
+    <a href="{{ url_for('methods') }}">Methods</a> explains each screen in plain English.
+    <a href="{{ url_for('pairs') }}">Top Pairs</a> lists standout OOS rows and unique pairs.
+    <a href="{{ url_for('ml_page') }}">ML Picks</a> covers features, labels, and scores.
+    <a href="{{ url_for('results_raw') }}">Raw Results</a> is the full pair-level table for audits.
+  </p>
+  <p class="small muted">OOS pair rows in saved tables: {{ n_oos_rows }}. Methods compared: {{ n_methods }}.</p>
+</section>
+{% endblock %}

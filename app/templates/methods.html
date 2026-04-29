@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% block title %}Methods — Pair Selection Results{% endblock %}
+{% block content %}
+<h1 class="page-title">Selection methods</h1>
+
+<div class="explain-box">
+  <h3>What is a selection method?</h3>
+  <p class="muted" style="margin:0">
+    A <strong>selection method</strong> is a rule (or model) that ranks or filters stock pairs <em>before</em> you run the same backtest.
+    Every method here uses the same spread z-score trading logic—only the candidate list changes.
+  </p>
+</div>
+
+<div class="why-box">
+  <h3>Why pair selection matters</h3>
+  <p class="muted" style="margin:0">
+    Mean-reversion on spreads only works when the residual is stable enough to revert. Poor pairs add noise, tail risk, and wasted trades.
+    Comparing methods isolates whether statistical screens—or ML on top of them—surface better pairs out-of-sample.
+  </p>
+</div>
+
+<div class="how-read">
+  <h3>How to read the charts</h3>
+  <p class="muted" style="margin:0">
+    <strong>Average Sharpe</strong> summarizes risk-adjusted OOS performance across pairs for that method.
+    <strong>Return vs drawdown</strong> plots average total return against average max drawdown (bubble size ≈ number of pairs).
+    <strong>Hit rate</strong> is the average fraction of winning trades in the OOS window.
+  </p>
+</div>
+
+<h2 class="section-heading-main">Each method in plain English</h2>
+<div class="method-cards-grid">
+  <div class="method-card">
+    <h3>Correlation</h3>
+    <p>Finds stocks whose returns historically moved together.</p>
+  </div>
+  <div class="method-card">
+    <h3>Distance</h3>
+    <p>Finds stocks whose normalized price paths stayed close.</p>
+  </div>
+  <div class="method-card">
+    <h3>Cointegration</h3>
+    <p>Tests whether a stable long-term statistical relationship exists.</p>
+  </div>
+  <div class="method-card">
+    <h3>Half-life</h3>
+    <p>Finds pairs whose spread historically reverted faster.</p>
+  </div>
+  <div class="method-card">
+    <h3>Hybrid</h3>
+    <p>Combines multiple statistical signals.</p>
+  </div>
+  <div class="method-card">
+    <h3>ML</h3>
+    <p>Uses historical pair features to rank pairs that look similar to prior successful pairs.</p>
+  </div>
+</div>
+
+<h2 class="section-heading-main">Charts</h2>
+<div class="chart-stack">
+  <div>
+    <p class="chart-note">Sharpe compares risk-adjusted performance across selection methods.</p>
+    {% if chart_method_sharpe %}
+    <div class="chart-card wide">{{ chart_method_sharpe|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Run <code>python main.py</code> first to generate method comparison data.</p>
+    {% endif %}
+  </div>
+  <div>
+    <p class="chart-note">Return vs drawdown highlights the tradeoff between upside and downside risk.</p>
+    {% if chart_return_dd %}
+    <div class="chart-card wide">{{ chart_return_dd|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Return vs drawdown scatter needs method-level aggregates.</p>
+    {% endif %}
+  </div>
+</div>
+
+<div class="chart-grid-two">
+  <div>
+    <p class="chart-note">Average OOS total return by method.</p>
+    {% if chart_total_return %}
+    <div class="chart-card compact">{{ chart_total_return|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Average return chart needs <code>final_method_comparison.csv</code>.</p>
+    {% endif %}
+  </div>
+  <div>
+    <p class="chart-note">Hit rate is the fraction of trades that finished positive.</p>
+    {% if chart_hit_rate %}
+    <div class="chart-card compact">{{ chart_hit_rate|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Hit rate chart unavailable until results exist.</p>
+    {% endif %}
+  </div>
+</div>
+
+<h2 class="section-heading-main">Method comparison table</h2>
+<p class="muted section-sub">Full numeric summary. The strongest row by <code>avg_sharpe</code> is highlighted.</p>
+
+{% if not rows %}
+<p class="alert">No method comparison data loaded.</p>
+{% else %}
+<div class="table-wrap">
+  <table class="data-table">
+    <thead>
+      <tr>
+        {% for c in columns %}<th>{{ c }}</th>{% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in rows %}
+      <tr class="{% if row.method == best_method_name %}row-best{% endif %}">
+        {% for c in columns %}
+        <td>{{ row[c] }}</td>
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% if table_truncated %}
+<p class="small muted">Showing top {{ rows|length }} rows. Full results: <code>results/tables/final_method_comparison.csv</code>.</p>
+{% endif %}
+<p class="small muted">Source: <code>final_method_comparison.csv</code></p>
+{% endif %}
+{% endblock %}

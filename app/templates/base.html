@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Strategy Lab{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+</head>
+<body class="layout-dark">
+  <header class="site-header glass">
+    <div class="container header-inner">
+      <a class="brand" href="{{ url_for('index') }}">Strategy Lab</a>
+      <nav class="nav-main">
+        <a href="{{ url_for('index') }}">Dashboard</a>
+        <a href="{{ url_for('pair_explorer') }}">Pair Explorer</a>
+        <a href="{{ url_for('methods') }}">Methods</a>
+        <a href="{{ url_for('pairs') }}">Top Pairs</a>
+        <a href="{{ url_for('etfs') }}">ETF Breakdown</a>
+        <a href="{{ url_for('ml_page') }}">ML Picks</a>
+        <a href="{{ url_for('live_monitor') }}">Live Monitor</a>
+        <a href="{{ url_for('results_raw') }}">Raw Results</a>
+      </nav>
+    </div>
+  </header>
+
+  {% if results_missing %}
+  <div class="container">
+    <p class="alert alert-warn">{{ missing_message }}</p>
+  </div>
+  {% endif %}
+
+  <main class="container main-content">
+    {# Narrative/layout utilities (see static/style.css): section-heading-main, explain-box, why-box, method-box, how-read, pipeline-grid, method-cards-grid, chart-stack, chart-grid-two, chart-card, metric-grid, metric-card, pill, positive, negative, muted #}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer glass">
+    <div class="container muted small">
+      Tables read from <code>results/tables/</code>. Pair Explorer recomputes charts from
+      <code>data/processed/adj_close_prices.csv</code> and project backtest logic—no live broker data.
+      Run <code>python main.py</code> to refresh pipeline outputs.
+    </div>
+  </footer>
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>

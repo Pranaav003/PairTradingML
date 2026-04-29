@@ -1,0 +1,1104 @@
+etf,sector,role,ticker_1,ticker_2,pair_id
+XLE,Energy,train,APA,BKR,XLE:APA-BKR
+XLE,Energy,train,APA,COP,XLE:APA-COP
+XLE,Energy,train,APA,CTRA,XLE:APA-CTRA
+XLE,Energy,train,APA,CVX,XLE:APA-CVX
+XLE,Energy,train,APA,DVN,XLE:APA-DVN
+XLE,Energy,train,APA,EOG,XLE:APA-EOG
+XLE,Energy,train,APA,EQT,XLE:APA-EQT
+XLE,Energy,train,APA,FANG,XLE:APA-FANG
+XLE,Energy,train,APA,HAL,XLE:APA-HAL
+XLE,Energy,train,APA,KMI,XLE:APA-KMI
+XLE,Energy,train,APA,MPC,XLE:APA-MPC
+XLE,Energy,train,APA,OXY,XLE:APA-OXY
+XLE,Energy,train,APA,PSX,XLE:APA-PSX
+XLE,Energy,train,APA,SLB,XLE:APA-SLB
+XLE,Energy,train,APA,VLO,XLE:APA-VLO
+XLE,Energy,train,APA,WMB,XLE:APA-WMB
+XLE,Energy,train,APA,XOM,XLE:APA-XOM
+XLE,Energy,train,BKR,COP,XLE:BKR-COP
+XLE,Energy,train,BKR,CTRA,XLE:BKR-CTRA
+XLE,Energy,train,BKR,CVX,XLE:BKR-CVX
+XLE,Energy,train,BKR,DVN,XLE:BKR-DVN
+XLE,Energy,train,BKR,EOG,XLE:BKR-EOG
+XLE,Energy,train,BKR,EQT,XLE:BKR-EQT
+XLE,Energy,train,BKR,FANG,XLE:BKR-FANG
+XLE,Energy,train,BKR,HAL,XLE:BKR-HAL
+XLE,Energy,train,BKR,KMI,XLE:BKR-KMI
+XLE,Energy,train,BKR,MPC,XLE:BKR-MPC
+XLE,Energy,train,BKR,OXY,XLE:BKR-OXY
+XLE,Energy,train,BKR,PSX,XLE:BKR-PSX
+XLE,Energy,train,BKR,SLB,XLE:BKR-SLB
+XLE,Energy,train,BKR,VLO,XLE:BKR-VLO
+XLE,Energy,train,BKR,WMB,XLE:BKR-WMB
+XLE,Energy,train,BKR,XOM,XLE:BKR-XOM
+XLE,Energy,train,COP,CTRA,XLE:COP-CTRA
+XLE,Energy,train,COP,CVX,XLE:COP-CVX
+XLE,Energy,train,COP,DVN,XLE:COP-DVN
+XLE,Energy,train,COP,EOG,XLE:COP-EOG
+XLE,Energy,train,COP,EQT,XLE:COP-EQT
+XLE,Energy,train,COP,FANG,XLE:COP-FANG
+XLE,Energy,train,COP,HAL,XLE:COP-HAL
+XLE,Energy,train,COP,KMI,XLE:COP-KMI
+XLE,Energy,train,COP,MPC,XLE:COP-MPC
+XLE,Energy,train,COP,OXY,XLE:COP-OXY
+XLE,Energy,train,COP,PSX,XLE:COP-PSX
+XLE,Energy,train,COP,SLB,XLE:COP-SLB
+XLE,Energy,train,COP,VLO,XLE:COP-VLO
+XLE,Energy,train,COP,WMB,XLE:COP-WMB
+XLE,Energy,train,COP,XOM,XLE:COP-XOM
+XLE,Energy,train,CTRA,CVX,XLE:CTRA-CVX
+XLE,Energy,train,CTRA,DVN,XLE:CTRA-DVN
+XLE,Energy,train,CTRA,EOG,XLE:CTRA-EOG
+XLE,Energy,train,CTRA,EQT,XLE:CTRA-EQT
+XLE,Energy,train,CTRA,FANG,XLE:CTRA-FANG
+XLE,Energy,train,CTRA,HAL,XLE:CTRA-HAL
+XLE,Energy,train,CTRA,KMI,XLE:CTRA-KMI
+XLE,Energy,train,CTRA,MPC,XLE:CTRA-MPC
+XLE,Energy,train,CTRA,OXY,XLE:CTRA-OXY
+XLE,Energy,train,CTRA,PSX,XLE:CTRA-PSX
+XLE,Energy,train,CTRA,SLB,XLE:CTRA-SLB
+XLE,Energy,train,CTRA,VLO,XLE:CTRA-VLO
+XLE,Energy,train,CTRA,WMB,XLE:CTRA-WMB
+XLE,Energy,train,CTRA,XOM,XLE:CTRA-XOM
+XLE,Energy,train,CVX,DVN,XLE:CVX-DVN
+XLE,Energy,train,CVX,EOG,XLE:CVX-EOG
+XLE,Energy,train,CVX,EQT,XLE:CVX-EQT
+XLE,Energy,train,CVX,FANG,XLE:CVX-FANG
+XLE,Energy,train,CVX,HAL,XLE:CVX-HAL
+XLE,Energy,train,CVX,KMI,XLE:CVX-KMI
+XLE,Energy,train,CVX,MPC,XLE:CVX-MPC
+XLE,Energy,train,CVX,OXY,XLE:CVX-OXY
+XLE,Energy,train,CVX,PSX,XLE:CVX-PSX
+XLE,Energy,train,CVX,SLB,XLE:CVX-SLB
+XLE,Energy,train,CVX,VLO,XLE:CVX-VLO
+XLE,Energy,train,CVX,WMB,XLE:CVX-WMB
+XLE,Energy,train,CVX,XOM,XLE:CVX-XOM
+XLE,Energy,train,DVN,EOG,XLE:DVN-EOG
+XLE,Energy,train,DVN,EQT,XLE:DVN-EQT
+XLE,Energy,train,DVN,FANG,XLE:DVN-FANG
+XLE,Energy,train,DVN,HAL,XLE:DVN-HAL
+XLE,Energy,train,DVN,KMI,XLE:DVN-KMI
+XLE,Energy,train,DVN,MPC,XLE:DVN-MPC
+XLE,Energy,train,DVN,OXY,XLE:DVN-OXY
+XLE,Energy,train,DVN,PSX,XLE:DVN-PSX
+XLE,Energy,train,DVN,SLB,XLE:DVN-SLB
+XLE,Energy,train,DVN,VLO,XLE:DVN-VLO
+XLE,Energy,train,DVN,WMB,XLE:DVN-WMB
+XLE,Energy,train,DVN,XOM,XLE:DVN-XOM
+XLE,Energy,train,EOG,EQT,XLE:EOG-EQT
+XLE,Energy,train,EOG,FANG,XLE:EOG-FANG
+XLE,Energy,train,EOG,HAL,XLE:EOG-HAL
+XLE,Energy,train,EOG,KMI,XLE:EOG-KMI
+XLE,Energy,train,EOG,MPC,XLE:EOG-MPC
+XLE,Energy,train,EOG,OXY,XLE:EOG-OXY
+XLE,Energy,train,EOG,PSX,XLE:EOG-PSX
+XLE,Energy,train,EOG,SLB,XLE:EOG-SLB
+XLE,Energy,train,EOG,VLO,XLE:EOG-VLO
+XLE,Energy,train,EOG,WMB,XLE:EOG-WMB
+XLE,Energy,train,EOG,XOM,XLE:EOG-XOM
+XLE,Energy,train,EQT,FANG,XLE:EQT-FANG
+XLE,Energy,train,EQT,HAL,XLE:EQT-HAL
+XLE,Energy,train,EQT,KMI,XLE:EQT-KMI
+XLE,Energy,train,EQT,MPC,XLE:EQT-MPC
+XLE,Energy,train,EQT,OXY,XLE:EQT-OXY
+XLE,Energy,train,EQT,PSX,XLE:EQT-PSX
+XLE,Energy,train,EQT,SLB,XLE:EQT-SLB
+XLE,Energy,train,EQT,VLO,XLE:EQT-VLO
+XLE,Energy,train,EQT,WMB,XLE:EQT-WMB
+XLE,Energy,train,EQT,XOM,XLE:EQT-XOM
+XLE,Energy,train,FANG,HAL,XLE:FANG-HAL
+XLE,Energy,train,FANG,KMI,XLE:FANG-KMI
+XLE,Energy,train,FANG,MPC,XLE:FANG-MPC
+XLE,Energy,train,FANG,OXY,XLE:FANG-OXY
+XLE,Energy,train,FANG,PSX,XLE:FANG-PSX
+XLE,Energy,train,FANG,SLB,XLE:FANG-SLB
+XLE,Energy,train,FANG,VLO,XLE:FANG-VLO
+XLE,Energy,train,FANG,WMB,XLE:FANG-WMB
+XLE,Energy,train,FANG,XOM,XLE:FANG-XOM
+XLE,Energy,train,HAL,KMI,XLE:HAL-KMI
+XLE,Energy,train,HAL,MPC,XLE:HAL-MPC
+XLE,Energy,train,HAL,OXY,XLE:HAL-OXY
+XLE,Energy,train,HAL,PSX,XLE:HAL-PSX
+XLE,Energy,train,HAL,SLB,XLE:HAL-SLB
+XLE,Energy,train,HAL,VLO,XLE:HAL-VLO
+XLE,Energy,train,HAL,WMB,XLE:HAL-WMB
+XLE,Energy,train,HAL,XOM,XLE:HAL-XOM
+XLE,Energy,train,KMI,MPC,XLE:KMI-MPC
+XLE,Energy,train,KMI,OXY,XLE:KMI-OXY
+XLE,Energy,train,KMI,PSX,XLE:KMI-PSX
+XLE,Energy,train,KMI,SLB,XLE:KMI-SLB
+XLE,Energy,train,KMI,VLO,XLE:KMI-VLO
+XLE,Energy,train,KMI,WMB,XLE:KMI-WMB
+XLE,Energy,train,KMI,XOM,XLE:KMI-XOM
+XLE,Energy,train,MPC,OXY,XLE:MPC-OXY
+XLE,Energy,train,MPC,PSX,XLE:MPC-PSX
+XLE,Energy,train,MPC,SLB,XLE:MPC-SLB
+XLE,Energy,train,MPC,VLO,XLE:MPC-VLO
+XLE,Energy,train,MPC,WMB,XLE:MPC-WMB
+XLE,Energy,train,MPC,XOM,XLE:MPC-XOM
+XLE,Energy,train,OXY,PSX,XLE:OXY-PSX
+XLE,Energy,train,OXY,SLB,XLE:OXY-SLB
+XLE,Energy,train,OXY,VLO,XLE:OXY-VLO
+XLE,Energy,train,OXY,WMB,XLE:OXY-WMB
+XLE,Energy,train,OXY,XOM,XLE:OXY-XOM
+XLE,Energy,train,PSX,SLB,XLE:PSX-SLB
+XLE,Energy,train,PSX,VLO,XLE:PSX-VLO
+XLE,Energy,train,PSX,WMB,XLE:PSX-WMB
+XLE,Energy,train,PSX,XOM,XLE:PSX-XOM
+XLE,Energy,train,SLB,VLO,XLE:SLB-VLO
+XLE,Energy,train,SLB,WMB,XLE:SLB-WMB
+XLE,Energy,train,SLB,XOM,XLE:SLB-XOM
+XLE,Energy,train,VLO,WMB,XLE:VLO-WMB
+XLE,Energy,train,VLO,XOM,XLE:VLO-XOM
+XLE,Energy,train,WMB,XOM,XLE:WMB-XOM
+XLF,Financials,train,AFL,AXP,XLF:AFL-AXP
+XLF,Financials,train,AFL,BAC,XLF:AFL-BAC
+XLF,Financials,train,AFL,BLK,XLF:AFL-BLK
+XLF,Financials,train,AFL,BRK-B,XLF:AFL-BRK-B
+XLF,Financials,train,AFL,C,XLF:AFL-C
+XLF,Financials,train,AFL,CME,XLF:AFL-CME
+XLF,Financials,train,AFL,COF,XLF:AFL-COF
+XLF,Financials,train,AFL,GS,XLF:AFL-GS
+XLF,Financials,train,AFL,ICE,XLF:AFL-ICE
+XLF,Financials,train,AFL,JPM,XLF:AFL-JPM
+XLF,Financials,train,AFL,MET,XLF:AFL-MET
+XLF,Financials,train,AFL,MS,XLF:AFL-MS
+XLF,Financials,train,AFL,PNC,XLF:AFL-PNC
+XLF,Financials,train,AFL,PRU,XLF:AFL-PRU
+XLF,Financials,train,AFL,SCHW,XLF:AFL-SCHW
+XLF,Financials,train,AFL,SPGI,XLF:AFL-SPGI
+XLF,Financials,train,AFL,TRV,XLF:AFL-TRV
+XLF,Financials,train,AFL,USB,XLF:AFL-USB
+XLF,Financials,train,AFL,WFC,XLF:AFL-WFC
+XLF,Financials,train,AXP,BAC,XLF:AXP-BAC
+XLF,Financials,train,AXP,BLK,XLF:AXP-BLK
+XLF,Financials,train,AXP,BRK-B,XLF:AXP-BRK-B
+XLF,Financials,train,AXP,C,XLF:AXP-C
+XLF,Financials,train,AXP,CME,XLF:AXP-CME
+XLF,Financials,train,AXP,COF,XLF:AXP-COF
+XLF,Financials,train,AXP,GS,XLF:AXP-GS
+XLF,Financials,train,AXP,ICE,XLF:AXP-ICE
+XLF,Financials,train,AXP,JPM,XLF:AXP-JPM
+XLF,Financials,train,AXP,MET,XLF:AXP-MET
+XLF,Financials,train,AXP,MS,XLF:AXP-MS
+XLF,Financials,train,AXP,PNC,XLF:AXP-PNC
+XLF,Financials,train,AXP,PRU,XLF:AXP-PRU
+XLF,Financials,train,AXP,SCHW,XLF:AXP-SCHW
+XLF,Financials,train,AXP,SPGI,XLF:AXP-SPGI
+XLF,Financials,train,AXP,TRV,XLF:AXP-TRV
+XLF,Financials,train,AXP,USB,XLF:AXP-USB
+XLF,Financials,train,AXP,WFC,XLF:AXP-WFC
+XLF,Financials,train,BAC,BLK,XLF:BAC-BLK
+XLF,Financials,train,BAC,BRK-B,XLF:BAC-BRK-B
+XLF,Financials,train,BAC,C,XLF:BAC-C
+XLF,Financials,train,BAC,CME,XLF:BAC-CME
+XLF,Financials,train,BAC,COF,XLF:BAC-COF
+XLF,Financials,train,BAC,GS,XLF:BAC-GS
+XLF,Financials,train,BAC,ICE,XLF:BAC-ICE
+XLF,Financials,train,BAC,JPM,XLF:BAC-JPM
+XLF,Financials,train,BAC,MET,XLF:BAC-MET
+XLF,Financials,train,BAC,MS,XLF:BAC-MS
+XLF,Financials,train,BAC,PNC,XLF:BAC-PNC
+XLF,Financials,train,BAC,PRU,XLF:BAC-PRU
+XLF,Financials,train,BAC,SCHW,XLF:BAC-SCHW
+XLF,Financials,train,BAC,SPGI,XLF:BAC-SPGI
+XLF,Financials,train,BAC,TRV,XLF:BAC-TRV
+XLF,Financials,train,BAC,USB,XLF:BAC-USB
+XLF,Financials,train,BAC,WFC,XLF:BAC-WFC
+XLF,Financials,train,BLK,BRK-B,XLF:BLK-BRK-B
+XLF,Financials,train,BLK,C,XLF:BLK-C
+XLF,Financials,train,BLK,CME,XLF:BLK-CME
+XLF,Financials,train,BLK,COF,XLF:BLK-COF
+XLF,Financials,train,BLK,GS,XLF:BLK-GS
+XLF,Financials,train,BLK,ICE,XLF:BLK-ICE
+XLF,Financials,train,BLK,JPM,XLF:BLK-JPM
+XLF,Financials,train,BLK,MET,XLF:BLK-MET
+XLF,Financials,train,BLK,MS,XLF:BLK-MS
+XLF,Financials,train,BLK,PNC,XLF:BLK-PNC
+XLF,Financials,train,BLK,PRU,XLF:BLK-PRU
+XLF,Financials,train,BLK,SCHW,XLF:BLK-SCHW
+XLF,Financials,train,BLK,SPGI,XLF:BLK-SPGI
+XLF,Financials,train,BLK,TRV,XLF:BLK-TRV
+XLF,Financials,train,BLK,USB,XLF:BLK-USB
+XLF,Financials,train,BLK,WFC,XLF:BLK-WFC
+XLF,Financials,train,BRK-B,C,XLF:BRK-B-C
+XLF,Financials,train,BRK-B,CME,XLF:BRK-B-CME
+XLF,Financials,train,BRK-B,COF,XLF:BRK-B-COF
+XLF,Financials,train,BRK-B,GS,XLF:BRK-B-GS
+XLF,Financials,train,BRK-B,ICE,XLF:BRK-B-ICE
+XLF,Financials,train,BRK-B,JPM,XLF:BRK-B-JPM
+XLF,Financials,train,BRK-B,MET,XLF:BRK-B-MET
+XLF,Financials,train,BRK-B,MS,XLF:BRK-B-MS
+XLF,Financials,train,BRK-B,PNC,XLF:BRK-B-PNC
+XLF,Financials,train,BRK-B,PRU,XLF:BRK-B-PRU
+XLF,Financials,train,BRK-B,SCHW,XLF:BRK-B-SCHW
+XLF,Financials,train,BRK-B,SPGI,XLF:BRK-B-SPGI
+XLF,Financials,train,BRK-B,TRV,XLF:BRK-B-TRV
+XLF,Financials,train,BRK-B,USB,XLF:BRK-B-USB
+XLF,Financials,train,BRK-B,WFC,XLF:BRK-B-WFC
+XLF,Financials,train,C,CME,XLF:C-CME
+XLF,Financials,train,C,COF,XLF:C-COF
+XLF,Financials,train,C,GS,XLF:C-GS
+XLF,Financials,train,C,ICE,XLF:C-ICE
+XLF,Financials,train,C,JPM,XLF:C-JPM
+XLF,Financials,train,C,MET,XLF:C-MET
+XLF,Financials,train,C,MS,XLF:C-MS
+XLF,Financials,train,C,PNC,XLF:C-PNC
+XLF,Financials,train,C,PRU,XLF:C-PRU
+XLF,Financials,train,C,SCHW,XLF:C-SCHW
+XLF,Financials,train,C,SPGI,XLF:C-SPGI
+XLF,Financials,train,C,TRV,XLF:C-TRV
+XLF,Financials,train,C,USB,XLF:C-USB
+XLF,Financials,train,C,WFC,XLF:C-WFC
+XLF,Financials,train,CME,COF,XLF:CME-COF
+XLF,Financials,train,CME,GS,XLF:CME-GS
+XLF,Financials,train,CME,ICE,XLF:CME-ICE
+XLF,Financials,train,CME,JPM,XLF:CME-JPM
+XLF,Financials,train,CME,MET,XLF:CME-MET
+XLF,Financials,train,CME,MS,XLF:CME-MS
+XLF,Financials,train,CME,PNC,XLF:CME-PNC
+XLF,Financials,train,CME,PRU,XLF:CME-PRU
+XLF,Financials,train,CME,SCHW,XLF:CME-SCHW
+XLF,Financials,train,CME,SPGI,XLF:CME-SPGI
+XLF,Financials,train,CME,TRV,XLF:CME-TRV
+XLF,Financials,train,CME,USB,XLF:CME-USB
+XLF,Financials,train,CME,WFC,XLF:CME-WFC
+XLF,Financials,train,COF,GS,XLF:COF-GS
+XLF,Financials,train,COF,ICE,XLF:COF-ICE
+XLF,Financials,train,COF,JPM,XLF:COF-JPM
+XLF,Financials,train,COF,MET,XLF:COF-MET
+XLF,Financials,train,COF,MS,XLF:COF-MS
+XLF,Financials,train,COF,PNC,XLF:COF-PNC
+XLF,Financials,train,COF,PRU,XLF:COF-PRU
+XLF,Financials,train,COF,SCHW,XLF:COF-SCHW
+XLF,Financials,train,COF,SPGI,XLF:COF-SPGI
+XLF,Financials,train,COF,TRV,XLF:COF-TRV
+XLF,Financials,train,COF,USB,XLF:COF-USB
+XLF,Financials,train,COF,WFC,XLF:COF-WFC
+XLF,Financials,train,GS,ICE,XLF:GS-ICE
+XLF,Financials,train,GS,JPM,XLF:GS-JPM
+XLF,Financials,train,GS,MET,XLF:GS-MET
+XLF,Financials,train,GS,MS,XLF:GS-MS
+XLF,Financials,train,GS,PNC,XLF:GS-PNC
+XLF,Financials,train,GS,PRU,XLF:GS-PRU
+XLF,Financials,train,GS,SCHW,XLF:GS-SCHW
+XLF,Financials,train,GS,SPGI,XLF:GS-SPGI
+XLF,Financials,train,GS,TRV,XLF:GS-TRV
+XLF,Financials,train,GS,USB,XLF:GS-USB
+XLF,Financials,train,GS,WFC,XLF:GS-WFC
+XLF,Financials,train,ICE,JPM,XLF:ICE-JPM
+XLF,Financials,train,ICE,MET,XLF:ICE-MET
+XLF,Financials,train,ICE,MS,XLF:ICE-MS
+XLF,Financials,train,ICE,PNC,XLF:ICE-PNC
+XLF,Financials,train,ICE,PRU,XLF:ICE-PRU
+XLF,Financials,train,ICE,SCHW,XLF:ICE-SCHW
+XLF,Financials,train,ICE,SPGI,XLF:ICE-SPGI
+XLF,Financials,train,ICE,TRV,XLF:ICE-TRV
+XLF,Financials,train,ICE,USB,XLF:ICE-USB
+XLF,Financials,train,ICE,WFC,XLF:ICE-WFC
+XLF,Financials,train,JPM,MET,XLF:JPM-MET
+XLF,Financials,train,JPM,MS,XLF:JPM-MS
+XLF,Financials,train,JPM,PNC,XLF:JPM-PNC
+XLF,Financials,train,JPM,PRU,XLF:JPM-PRU
+XLF,Financials,train,JPM,SCHW,XLF:JPM-SCHW
+XLF,Financials,train,JPM,SPGI,XLF:JPM-SPGI
+XLF,Financials,train,JPM,TRV,XLF:JPM-TRV
+XLF,Financials,train,JPM,USB,XLF:JPM-USB
+XLF,Financials,train,JPM,WFC,XLF:JPM-WFC
+XLF,Financials,train,MET,MS,XLF:MET-MS
+XLF,Financials,train,MET,PNC,XLF:MET-PNC
+XLF,Financials,train,MET,PRU,XLF:MET-PRU
+XLF,Financials,train,MET,SCHW,XLF:MET-SCHW
+XLF,Financials,train,MET,SPGI,XLF:MET-SPGI
+XLF,Financials,train,MET,TRV,XLF:MET-TRV
+XLF,Financials,train,MET,USB,XLF:MET-USB
+XLF,Financials,train,MET,WFC,XLF:MET-WFC
+XLF,Financials,train,MS,PNC,XLF:MS-PNC
+XLF,Financials,train,MS,PRU,XLF:MS-PRU
+XLF,Financials,train,MS,SCHW,XLF:MS-SCHW
+XLF,Financials,train,MS,SPGI,XLF:MS-SPGI
+XLF,Financials,train,MS,TRV,XLF:MS-TRV
+XLF,Financials,train,MS,USB,XLF:MS-USB
+XLF,Financials,train,MS,WFC,XLF:MS-WFC
+XLF,Financials,train,PNC,PRU,XLF:PNC-PRU
+XLF,Financials,train,PNC,SCHW,XLF:PNC-SCHW
+XLF,Financials,train,PNC,SPGI,XLF:PNC-SPGI
+XLF,Financials,train,PNC,TRV,XLF:PNC-TRV
+XLF,Financials,train,PNC,USB,XLF:PNC-USB
+XLF,Financials,train,PNC,WFC,XLF:PNC-WFC
+XLF,Financials,train,PRU,SCHW,XLF:PRU-SCHW
+XLF,Financials,train,PRU,SPGI,XLF:PRU-SPGI
+XLF,Financials,train,PRU,TRV,XLF:PRU-TRV
+XLF,Financials,train,PRU,USB,XLF:PRU-USB
+XLF,Financials,train,PRU,WFC,XLF:PRU-WFC
+XLF,Financials,train,SCHW,SPGI,XLF:SCHW-SPGI
+XLF,Financials,train,SCHW,TRV,XLF:SCHW-TRV
+XLF,Financials,train,SCHW,USB,XLF:SCHW-USB
+XLF,Financials,train,SCHW,WFC,XLF:SCHW-WFC
+XLF,Financials,train,SPGI,TRV,XLF:SPGI-TRV
+XLF,Financials,train,SPGI,USB,XLF:SPGI-USB
+XLF,Financials,train,SPGI,WFC,XLF:SPGI-WFC
+XLF,Financials,train,TRV,USB,XLF:TRV-USB
+XLF,Financials,train,TRV,WFC,XLF:TRV-WFC
+XLF,Financials,train,USB,WFC,XLF:USB-WFC
+XLI,Industrials,test,ADP,BA,XLI:ADP-BA
+XLI,Industrials,test,ADP,CAT,XLI:ADP-CAT
+XLI,Industrials,test,ADP,CSX,XLI:ADP-CSX
+XLI,Industrials,test,ADP,DE,XLI:ADP-DE
+XLI,Industrials,test,ADP,EMR,XLI:ADP-EMR
+XLI,Industrials,test,ADP,ETN,XLI:ADP-ETN
+XLI,Industrials,test,ADP,GD,XLI:ADP-GD
+XLI,Industrials,test,ADP,GE,XLI:ADP-GE
+XLI,Industrials,test,ADP,HON,XLI:ADP-HON
+XLI,Industrials,test,ADP,ITW,XLI:ADP-ITW
+XLI,Industrials,test,ADP,LMT,XLI:ADP-LMT
+XLI,Industrials,test,ADP,MMM,XLI:ADP-MMM
+XLI,Industrials,test,ADP,NOC,XLI:ADP-NOC
+XLI,Industrials,test,ADP,NSC,XLI:ADP-NSC
+XLI,Industrials,test,ADP,PH,XLI:ADP-PH
+XLI,Industrials,test,ADP,RTX,XLI:ADP-RTX
+XLI,Industrials,test,ADP,UNP,XLI:ADP-UNP
+XLI,Industrials,test,ADP,UPS,XLI:ADP-UPS
+XLI,Industrials,test,ADP,WM,XLI:ADP-WM
+XLI,Industrials,test,BA,CAT,XLI:BA-CAT
+XLI,Industrials,test,BA,CSX,XLI:BA-CSX
+XLI,Industrials,test,BA,DE,XLI:BA-DE
+XLI,Industrials,test,BA,EMR,XLI:BA-EMR
+XLI,Industrials,test,BA,ETN,XLI:BA-ETN
+XLI,Industrials,test,BA,GD,XLI:BA-GD
+XLI,Industrials,test,BA,GE,XLI:BA-GE
+XLI,Industrials,test,BA,HON,XLI:BA-HON
+XLI,Industrials,test,BA,ITW,XLI:BA-ITW
+XLI,Industrials,test,BA,LMT,XLI:BA-LMT
+XLI,Industrials,test,BA,MMM,XLI:BA-MMM
+XLI,Industrials,test,BA,NOC,XLI:BA-NOC
+XLI,Industrials,test,BA,NSC,XLI:BA-NSC
+XLI,Industrials,test,BA,PH,XLI:BA-PH
+XLI,Industrials,test,BA,RTX,XLI:BA-RTX
+XLI,Industrials,test,BA,UNP,XLI:BA-UNP
+XLI,Industrials,test,BA,UPS,XLI:BA-UPS
+XLI,Industrials,test,BA,WM,XLI:BA-WM
+XLI,Industrials,test,CAT,CSX,XLI:CAT-CSX
+XLI,Industrials,test,CAT,DE,XLI:CAT-DE
+XLI,Industrials,test,CAT,EMR,XLI:CAT-EMR
+XLI,Industrials,test,CAT,ETN,XLI:CAT-ETN
+XLI,Industrials,test,CAT,GD,XLI:CAT-GD
+XLI,Industrials,test,CAT,GE,XLI:CAT-GE
+XLI,Industrials,test,CAT,HON,XLI:CAT-HON
+XLI,Industrials,test,CAT,ITW,XLI:CAT-ITW
+XLI,Industrials,test,CAT,LMT,XLI:CAT-LMT
+XLI,Industrials,test,CAT,MMM,XLI:CAT-MMM
+XLI,Industrials,test,CAT,NOC,XLI:CAT-NOC
+XLI,Industrials,test,CAT,NSC,XLI:CAT-NSC
+XLI,Industrials,test,CAT,PH,XLI:CAT-PH
+XLI,Industrials,test,CAT,RTX,XLI:CAT-RTX
+XLI,Industrials,test,CAT,UNP,XLI:CAT-UNP
+XLI,Industrials,test,CAT,UPS,XLI:CAT-UPS
+XLI,Industrials,test,CAT,WM,XLI:CAT-WM
+XLI,Industrials,test,CSX,DE,XLI:CSX-DE
+XLI,Industrials,test,CSX,EMR,XLI:CSX-EMR
+XLI,Industrials,test,CSX,ETN,XLI:CSX-ETN
+XLI,Industrials,test,CSX,GD,XLI:CSX-GD
+XLI,Industrials,test,CSX,GE,XLI:CSX-GE
+XLI,Industrials,test,CSX,HON,XLI:CSX-HON
+XLI,Industrials,test,CSX,ITW,XLI:CSX-ITW
+XLI,Industrials,test,CSX,LMT,XLI:CSX-LMT
+XLI,Industrials,test,CSX,MMM,XLI:CSX-MMM
+XLI,Industrials,test,CSX,NOC,XLI:CSX-NOC
+XLI,Industrials,test,CSX,NSC,XLI:CSX-NSC
+XLI,Industrials,test,CSX,PH,XLI:CSX-PH
+XLI,Industrials,test,CSX,RTX,XLI:CSX-RTX
+XLI,Industrials,test,CSX,UNP,XLI:CSX-UNP
+XLI,Industrials,test,CSX,UPS,XLI:CSX-UPS
+XLI,Industrials,test,CSX,WM,XLI:CSX-WM
+XLI,Industrials,test,DE,EMR,XLI:DE-EMR
+XLI,Industrials,test,DE,ETN,XLI:DE-ETN
+XLI,Industrials,test,DE,GD,XLI:DE-GD
+XLI,Industrials,test,DE,GE,XLI:DE-GE
+XLI,Industrials,test,DE,HON,XLI:DE-HON
+XLI,Industrials,test,DE,ITW,XLI:DE-ITW
+XLI,Industrials,test,DE,LMT,XLI:DE-LMT
+XLI,Industrials,test,DE,MMM,XLI:DE-MMM
+XLI,Industrials,test,DE,NOC,XLI:DE-NOC
+XLI,Industrials,test,DE,NSC,XLI:DE-NSC
+XLI,Industrials,test,DE,PH,XLI:DE-PH
+XLI,Industrials,test,DE,RTX,XLI:DE-RTX
+XLI,Industrials,test,DE,UNP,XLI:DE-UNP
+XLI,Industrials,test,DE,UPS,XLI:DE-UPS
+XLI,Industrials,test,DE,WM,XLI:DE-WM
+XLI,Industrials,test,EMR,ETN,XLI:EMR-ETN
+XLI,Industrials,test,EMR,GD,XLI:EMR-GD
+XLI,Industrials,test,EMR,GE,XLI:EMR-GE
+XLI,Industrials,test,EMR,HON,XLI:EMR-HON
+XLI,Industrials,test,EMR,ITW,XLI:EMR-ITW
+XLI,Industrials,test,EMR,LMT,XLI:EMR-LMT
+XLI,Industrials,test,EMR,MMM,XLI:EMR-MMM
+XLI,Industrials,test,EMR,NOC,XLI:EMR-NOC
+XLI,Industrials,test,EMR,NSC,XLI:EMR-NSC
+XLI,Industrials,test,EMR,PH,XLI:EMR-PH
+XLI,Industrials,test,EMR,RTX,XLI:EMR-RTX
+XLI,Industrials,test,EMR,UNP,XLI:EMR-UNP
+XLI,Industrials,test,EMR,UPS,XLI:EMR-UPS
+XLI,Industrials,test,EMR,WM,XLI:EMR-WM
+XLI,Industrials,test,ETN,GD,XLI:ETN-GD
+XLI,Industrials,test,ETN,GE,XLI:ETN-GE
+XLI,Industrials,test,ETN,HON,XLI:ETN-HON
+XLI,Industrials,test,ETN,ITW,XLI:ETN-ITW
+XLI,Industrials,test,ETN,LMT,XLI:ETN-LMT
+XLI,Industrials,test,ETN,MMM,XLI:ETN-MMM
+XLI,Industrials,test,ETN,NOC,XLI:ETN-NOC
+XLI,Industrials,test,ETN,NSC,XLI:ETN-NSC
+XLI,Industrials,test,ETN,PH,XLI:ETN-PH
+XLI,Industrials,test,ETN,RTX,XLI:ETN-RTX
+XLI,Industrials,test,ETN,UNP,XLI:ETN-UNP
+XLI,Industrials,test,ETN,UPS,XLI:ETN-UPS
+XLI,Industrials,test,ETN,WM,XLI:ETN-WM
+XLI,Industrials,test,GD,GE,XLI:GD-GE
+XLI,Industrials,test,GD,HON,XLI:GD-HON
+XLI,Industrials,test,GD,ITW,XLI:GD-ITW
+XLI,Industrials,test,GD,LMT,XLI:GD-LMT
+XLI,Industrials,test,GD,MMM,XLI:GD-MMM
+XLI,Industrials,test,GD,NOC,XLI:GD-NOC
+XLI,Industrials,test,GD,NSC,XLI:GD-NSC
+XLI,Industrials,test,GD,PH,XLI:GD-PH
+XLI,Industrials,test,GD,RTX,XLI:GD-RTX
+XLI,Industrials,test,GD,UNP,XLI:GD-UNP
+XLI,Industrials,test,GD,UPS,XLI:GD-UPS
+XLI,Industrials,test,GD,WM,XLI:GD-WM
+XLI,Industrials,test,GE,HON,XLI:GE-HON
+XLI,Industrials,test,GE,ITW,XLI:GE-ITW
+XLI,Industrials,test,GE,LMT,XLI:GE-LMT
+XLI,Industrials,test,GE,MMM,XLI:GE-MMM
+XLI,Industrials,test,GE,NOC,XLI:GE-NOC
+XLI,Industrials,test,GE,NSC,XLI:GE-NSC
+XLI,Industrials,test,GE,PH,XLI:GE-PH
+XLI,Industrials,test,GE,RTX,XLI:GE-RTX
+XLI,Industrials,test,GE,UNP,XLI:GE-UNP
+XLI,Industrials,test,GE,UPS,XLI:GE-UPS
+XLI,Industrials,test,GE,WM,XLI:GE-WM
+XLI,Industrials,test,HON,ITW,XLI:HON-ITW
+XLI,Industrials,test,HON,LMT,XLI:HON-LMT
+XLI,Industrials,test,HON,MMM,XLI:HON-MMM
+XLI,Industrials,test,HON,NOC,XLI:HON-NOC
+XLI,Industrials,test,HON,NSC,XLI:HON-NSC
+XLI,Industrials,test,HON,PH,XLI:HON-PH
+XLI,Industrials,test,HON,RTX,XLI:HON-RTX
+XLI,Industrials,test,HON,UNP,XLI:HON-UNP
+XLI,Industrials,test,HON,UPS,XLI:HON-UPS
+XLI,Industrials,test,HON,WM,XLI:HON-WM
+XLI,Industrials,test,ITW,LMT,XLI:ITW-LMT
+XLI,Industrials,test,ITW,MMM,XLI:ITW-MMM
+XLI,Industrials,test,ITW,NOC,XLI:ITW-NOC
+XLI,Industrials,test,ITW,NSC,XLI:ITW-NSC
+XLI,Industrials,test,ITW,PH,XLI:ITW-PH
+XLI,Industrials,test,ITW,RTX,XLI:ITW-RTX
+XLI,Industrials,test,ITW,UNP,XLI:ITW-UNP
+XLI,Industrials,test,ITW,UPS,XLI:ITW-UPS
+XLI,Industrials,test,ITW,WM,XLI:ITW-WM
+XLI,Industrials,test,LMT,MMM,XLI:LMT-MMM
+XLI,Industrials,test,LMT,NOC,XLI:LMT-NOC
+XLI,Industrials,test,LMT,NSC,XLI:LMT-NSC
+XLI,Industrials,test,LMT,PH,XLI:LMT-PH
+XLI,Industrials,test,LMT,RTX,XLI:LMT-RTX
+XLI,Industrials,test,LMT,UNP,XLI:LMT-UNP
+XLI,Industrials,test,LMT,UPS,XLI:LMT-UPS
+XLI,Industrials,test,LMT,WM,XLI:LMT-WM
+XLI,Industrials,test,MMM,NOC,XLI:MMM-NOC
+XLI,Industrials,test,MMM,NSC,XLI:MMM-NSC
+XLI,Industrials,test,MMM,PH,XLI:MMM-PH
+XLI,Industrials,test,MMM,RTX,XLI:MMM-RTX
+XLI,Industrials,test,MMM,UNP,XLI:MMM-UNP
+XLI,Industrials,test,MMM,UPS,XLI:MMM-UPS
+XLI,Industrials,test,MMM,WM,XLI:MMM-WM
+XLI,Industrials,test,NOC,NSC,XLI:NOC-NSC
+XLI,Industrials,test,NOC,PH,XLI:NOC-PH
+XLI,Industrials,test,NOC,RTX,XLI:NOC-RTX
+XLI,Industrials,test,NOC,UNP,XLI:NOC-UNP
+XLI,Industrials,test,NOC,UPS,XLI:NOC-UPS
+XLI,Industrials,test,NOC,WM,XLI:NOC-WM
+XLI,Industrials,test,NSC,PH,XLI:NSC-PH
+XLI,Industrials,test,NSC,RTX,XLI:NSC-RTX
+XLI,Industrials,test,NSC,UNP,XLI:NSC-UNP
+XLI,Industrials,test,NSC,UPS,XLI:NSC-UPS
+XLI,Industrials,test,NSC,WM,XLI:NSC-WM
+XLI,Industrials,test,PH,RTX,XLI:PH-RTX
+XLI,Industrials,test,PH,UNP,XLI:PH-UNP
+XLI,Industrials,test,PH,UPS,XLI:PH-UPS
+XLI,Industrials,test,PH,WM,XLI:PH-WM
+XLI,Industrials,test,RTX,UNP,XLI:RTX-UNP
+XLI,Industrials,test,RTX,UPS,XLI:RTX-UPS
+XLI,Industrials,test,RTX,WM,XLI:RTX-WM
+XLI,Industrials,test,UNP,UPS,XLI:UNP-UPS
+XLI,Industrials,test,UNP,WM,XLI:UNP-WM
+XLI,Industrials,test,UPS,WM,XLI:UPS-WM
+XLK,Technology,train,AAPL,ACN,XLK:AAPL-ACN
+XLK,Technology,train,AAPL,ADBE,XLK:AAPL-ADBE
+XLK,Technology,train,AAPL,AMAT,XLK:AAPL-AMAT
+XLK,Technology,train,AAPL,AMD,XLK:AAPL-AMD
+XLK,Technology,train,AAPL,AVGO,XLK:AAPL-AVGO
+XLK,Technology,train,AAPL,CRM,XLK:AAPL-CRM
+XLK,Technology,train,AAPL,CSCO,XLK:AAPL-CSCO
+XLK,Technology,train,AAPL,IBM,XLK:AAPL-IBM
+XLK,Technology,train,AAPL,INTU,XLK:AAPL-INTU
+XLK,Technology,train,AAPL,KLAC,XLK:AAPL-KLAC
+XLK,Technology,train,AAPL,LRCX,XLK:AAPL-LRCX
+XLK,Technology,train,AAPL,MSFT,XLK:AAPL-MSFT
+XLK,Technology,train,AAPL,MU,XLK:AAPL-MU
+XLK,Technology,train,AAPL,NOW,XLK:AAPL-NOW
+XLK,Technology,train,AAPL,NVDA,XLK:AAPL-NVDA
+XLK,Technology,train,AAPL,ORCL,XLK:AAPL-ORCL
+XLK,Technology,train,AAPL,PANW,XLK:AAPL-PANW
+XLK,Technology,train,AAPL,QCOM,XLK:AAPL-QCOM
+XLK,Technology,train,AAPL,TXN,XLK:AAPL-TXN
+XLK,Technology,train,ACN,ADBE,XLK:ACN-ADBE
+XLK,Technology,train,ACN,AMAT,XLK:ACN-AMAT
+XLK,Technology,train,ACN,AMD,XLK:ACN-AMD
+XLK,Technology,train,ACN,AVGO,XLK:ACN-AVGO
+XLK,Technology,train,ACN,CRM,XLK:ACN-CRM
+XLK,Technology,train,ACN,CSCO,XLK:ACN-CSCO
+XLK,Technology,train,ACN,IBM,XLK:ACN-IBM
+XLK,Technology,train,ACN,INTU,XLK:ACN-INTU
+XLK,Technology,train,ACN,KLAC,XLK:ACN-KLAC
+XLK,Technology,train,ACN,LRCX,XLK:ACN-LRCX
+XLK,Technology,train,ACN,MSFT,XLK:ACN-MSFT
+XLK,Technology,train,ACN,MU,XLK:ACN-MU
+XLK,Technology,train,ACN,NOW,XLK:ACN-NOW
+XLK,Technology,train,ACN,NVDA,XLK:ACN-NVDA
+XLK,Technology,train,ACN,ORCL,XLK:ACN-ORCL
+XLK,Technology,train,ACN,PANW,XLK:ACN-PANW
+XLK,Technology,train,ACN,QCOM,XLK:ACN-QCOM
+XLK,Technology,train,ACN,TXN,XLK:ACN-TXN
+XLK,Technology,train,ADBE,AMAT,XLK:ADBE-AMAT
+XLK,Technology,train,ADBE,AMD,XLK:ADBE-AMD
+XLK,Technology,train,ADBE,AVGO,XLK:ADBE-AVGO
+XLK,Technology,train,ADBE,CRM,XLK:ADBE-CRM
+XLK,Technology,train,ADBE,CSCO,XLK:ADBE-CSCO
+XLK,Technology,train,ADBE,IBM,XLK:ADBE-IBM
+XLK,Technology,train,ADBE,INTU,XLK:ADBE-INTU
+XLK,Technology,train,ADBE,KLAC,XLK:ADBE-KLAC
+XLK,Technology,train,ADBE,LRCX,XLK:ADBE-LRCX
+XLK,Technology,train,ADBE,MSFT,XLK:ADBE-MSFT
+XLK,Technology,train,ADBE,MU,XLK:ADBE-MU
+XLK,Technology,train,ADBE,NOW,XLK:ADBE-NOW
+XLK,Technology,train,ADBE,NVDA,XLK:ADBE-NVDA
+XLK,Technology,train,ADBE,ORCL,XLK:ADBE-ORCL
+XLK,Technology,train,ADBE,PANW,XLK:ADBE-PANW
+XLK,Technology,train,ADBE,QCOM,XLK:ADBE-QCOM
+XLK,Technology,train,ADBE,TXN,XLK:ADBE-TXN
+XLK,Technology,train,AMAT,AMD,XLK:AMAT-AMD
+XLK,Technology,train,AMAT,AVGO,XLK:AMAT-AVGO
+XLK,Technology,train,AMAT,CRM,XLK:AMAT-CRM
+XLK,Technology,train,AMAT,CSCO,XLK:AMAT-CSCO
+XLK,Technology,train,AMAT,IBM,XLK:AMAT-IBM
+XLK,Technology,train,AMAT,INTU,XLK:AMAT-INTU
+XLK,Technology,train,AMAT,KLAC,XLK:AMAT-KLAC
+XLK,Technology,train,AMAT,LRCX,XLK:AMAT-LRCX
+XLK,Technology,train,AMAT,MSFT,XLK:AMAT-MSFT
+XLK,Technology,train,AMAT,MU,XLK:AMAT-MU
+XLK,Technology,train,AMAT,NOW,XLK:AMAT-NOW
+XLK,Technology,train,AMAT,NVDA,XLK:AMAT-NVDA
+XLK,Technology,train,AMAT,ORCL,XLK:AMAT-ORCL
+XLK,Technology,train,AMAT,PANW,XLK:AMAT-PANW
+XLK,Technology,train,AMAT,QCOM,XLK:AMAT-QCOM
+XLK,Technology,train,AMAT,TXN,XLK:AMAT-TXN
+XLK,Technology,train,AMD,AVGO,XLK:AMD-AVGO
+XLK,Technology,train,AMD,CRM,XLK:AMD-CRM
+XLK,Technology,train,AMD,CSCO,XLK:AMD-CSCO
+XLK,Technology,train,AMD,IBM,XLK:AMD-IBM
+XLK,Technology,train,AMD,INTU,XLK:AMD-INTU
+XLK,Technology,train,AMD,KLAC,XLK:AMD-KLAC
+XLK,Technology,train,AMD,LRCX,XLK:AMD-LRCX
+XLK,Technology,train,AMD,MSFT,XLK:AMD-MSFT
+XLK,Technology,train,AMD,MU,XLK:AMD-MU
+XLK,Technology,train,AMD,NOW,XLK:AMD-NOW
+XLK,Technology,train,AMD,NVDA,XLK:AMD-NVDA
+XLK,Technology,train,AMD,ORCL,XLK:AMD-ORCL
+XLK,Technology,train,AMD,PANW,XLK:AMD-PANW
+XLK,Technology,train,AMD,QCOM,XLK:AMD-QCOM
+XLK,Technology,train,AMD,TXN,XLK:AMD-TXN
+XLK,Technology,train,AVGO,CRM,XLK:AVGO-CRM
+XLK,Technology,train,AVGO,CSCO,XLK:AVGO-CSCO
+XLK,Technology,train,AVGO,IBM,XLK:AVGO-IBM
+XLK,Technology,train,AVGO,INTU,XLK:AVGO-INTU
+XLK,Technology,train,AVGO,KLAC,XLK:AVGO-KLAC
+XLK,Technology,train,AVGO,LRCX,XLK:AVGO-LRCX
+XLK,Technology,train,AVGO,MSFT,XLK:AVGO-MSFT
+XLK,Technology,train,AVGO,MU,XLK:AVGO-MU
+XLK,Technology,train,AVGO,NOW,XLK:AVGO-NOW
+XLK,Technology,train,AVGO,NVDA,XLK:AVGO-NVDA
+XLK,Technology,train,AVGO,ORCL,XLK:AVGO-ORCL
+XLK,Technology,train,AVGO,PANW,XLK:AVGO-PANW
+XLK,Technology,train,AVGO,QCOM,XLK:AVGO-QCOM
+XLK,Technology,train,AVGO,TXN,XLK:AVGO-TXN
+XLK,Technology,train,CRM,CSCO,XLK:CRM-CSCO
+XLK,Technology,train,CRM,IBM,XLK:CRM-IBM
+XLK,Technology,train,CRM,INTU,XLK:CRM-INTU
+XLK,Technology,train,CRM,KLAC,XLK:CRM-KLAC
+XLK,Technology,train,CRM,LRCX,XLK:CRM-LRCX
+XLK,Technology,train,CRM,MSFT,XLK:CRM-MSFT
+XLK,Technology,train,CRM,MU,XLK:CRM-MU
+XLK,Technology,train,CRM,NOW,XLK:CRM-NOW
+XLK,Technology,train,CRM,NVDA,XLK:CRM-NVDA
+XLK,Technology,train,CRM,ORCL,XLK:CRM-ORCL
+XLK,Technology,train,CRM,PANW,XLK:CRM-PANW
+XLK,Technology,train,CRM,QCOM,XLK:CRM-QCOM
+XLK,Technology,train,CRM,TXN,XLK:CRM-TXN
+XLK,Technology,train,CSCO,IBM,XLK:CSCO-IBM
+XLK,Technology,train,CSCO,INTU,XLK:CSCO-INTU
+XLK,Technology,train,CSCO,KLAC,XLK:CSCO-KLAC
+XLK,Technology,train,CSCO,LRCX,XLK:CSCO-LRCX
+XLK,Technology,train,CSCO,MSFT,XLK:CSCO-MSFT
+XLK,Technology,train,CSCO,MU,XLK:CSCO-MU
+XLK,Technology,train,CSCO,NOW,XLK:CSCO-NOW
+XLK,Technology,train,CSCO,NVDA,XLK:CSCO-NVDA
+XLK,Technology,train,CSCO,ORCL,XLK:CSCO-ORCL
+XLK,Technology,train,CSCO,PANW,XLK:CSCO-PANW
+XLK,Technology,train,CSCO,QCOM,XLK:CSCO-QCOM
+XLK,Technology,train,CSCO,TXN,XLK:CSCO-TXN
+XLK,Technology,train,IBM,INTU,XLK:IBM-INTU
+XLK,Technology,train,IBM,KLAC,XLK:IBM-KLAC
+XLK,Technology,train,IBM,LRCX,XLK:IBM-LRCX
+XLK,Technology,train,IBM,MSFT,XLK:IBM-MSFT
+XLK,Technology,train,IBM,MU,XLK:IBM-MU
+XLK,Technology,train,IBM,NOW,XLK:IBM-NOW
+XLK,Technology,train,IBM,NVDA,XLK:IBM-NVDA
+XLK,Technology,train,IBM,ORCL,XLK:IBM-ORCL
+XLK,Technology,train,IBM,PANW,XLK:IBM-PANW
+XLK,Technology,train,IBM,QCOM,XLK:IBM-QCOM
+XLK,Technology,train,IBM,TXN,XLK:IBM-TXN
+XLK,Technology,train,INTU,KLAC,XLK:INTU-KLAC
+XLK,Technology,train,INTU,LRCX,XLK:INTU-LRCX
+XLK,Technology,train,INTU,MSFT,XLK:INTU-MSFT
+XLK,Technology,train,INTU,MU,XLK:INTU-MU
+XLK,Technology,train,INTU,NOW,XLK:INTU-NOW
+XLK,Technology,train,INTU,NVDA,XLK:INTU-NVDA
+XLK,Technology,train,INTU,ORCL,XLK:INTU-ORCL
+XLK,Technology,train,INTU,PANW,XLK:INTU-PANW
+XLK,Technology,train,INTU,QCOM,XLK:INTU-QCOM
+XLK,Technology,train,INTU,TXN,XLK:INTU-TXN
+XLK,Technology,train,KLAC,LRCX,XLK:KLAC-LRCX
+XLK,Technology,train,KLAC,MSFT,XLK:KLAC-MSFT
+XLK,Technology,train,KLAC,MU,XLK:KLAC-MU
+XLK,Technology,train,KLAC,NOW,XLK:KLAC-NOW
+XLK,Technology,train,KLAC,NVDA,XLK:KLAC-NVDA
+XLK,Technology,train,KLAC,ORCL,XLK:KLAC-ORCL
+XLK,Technology,train,KLAC,PANW,XLK:KLAC-PANW
+XLK,Technology,train,KLAC,QCOM,XLK:KLAC-QCOM
+XLK,Technology,train,KLAC,TXN,XLK:KLAC-TXN
+XLK,Technology,train,LRCX,MSFT,XLK:LRCX-MSFT
+XLK,Technology,train,LRCX,MU,XLK:LRCX-MU
+XLK,Technology,train,LRCX,NOW,XLK:LRCX-NOW
+XLK,Technology,train,LRCX,NVDA,XLK:LRCX-NVDA
+XLK,Technology,train,LRCX,ORCL,XLK:LRCX-ORCL
+XLK,Technology,train,LRCX,PANW,XLK:LRCX-PANW
+XLK,Technology,train,LRCX,QCOM,XLK:LRCX-QCOM
+XLK,Technology,train,LRCX,TXN,XLK:LRCX-TXN
+XLK,Technology,train,MSFT,MU,XLK:MSFT-MU
+XLK,Technology,train,MSFT,NOW,XLK:MSFT-NOW
+XLK,Technology,train,MSFT,NVDA,XLK:MSFT-NVDA
+XLK,Technology,train,MSFT,ORCL,XLK:MSFT-ORCL
+XLK,Technology,train,MSFT,PANW,XLK:MSFT-PANW
+XLK,Technology,train,MSFT,QCOM,XLK:MSFT-QCOM
+XLK,Technology,train,MSFT,TXN,XLK:MSFT-TXN
+XLK,Technology,train,MU,NOW,XLK:MU-NOW
+XLK,Technology,train,MU,NVDA,XLK:MU-NVDA
+XLK,Technology,train,MU,ORCL,XLK:MU-ORCL
+XLK,Technology,train,MU,PANW,XLK:MU-PANW
+XLK,Technology,train,MU,QCOM,XLK:MU-QCOM
+XLK,Technology,train,MU,TXN,XLK:MU-TXN
+XLK,Technology,train,NOW,NVDA,XLK:NOW-NVDA
+XLK,Technology,train,NOW,ORCL,XLK:NOW-ORCL
+XLK,Technology,train,NOW,PANW,XLK:NOW-PANW
+XLK,Technology,train,NOW,QCOM,XLK:NOW-QCOM
+XLK,Technology,train,NOW,TXN,XLK:NOW-TXN
+XLK,Technology,train,NVDA,ORCL,XLK:NVDA-ORCL
+XLK,Technology,train,NVDA,PANW,XLK:NVDA-PANW
+XLK,Technology,train,NVDA,QCOM,XLK:NVDA-QCOM
+XLK,Technology,train,NVDA,TXN,XLK:NVDA-TXN
+XLK,Technology,train,ORCL,PANW,XLK:ORCL-PANW
+XLK,Technology,train,ORCL,QCOM,XLK:ORCL-QCOM
+XLK,Technology,train,ORCL,TXN,XLK:ORCL-TXN
+XLK,Technology,train,PANW,QCOM,XLK:PANW-QCOM
+XLK,Technology,train,PANW,TXN,XLK:PANW-TXN
+XLK,Technology,train,QCOM,TXN,XLK:QCOM-TXN
+XLV,Healthcare,test,ABBV,ABT,XLV:ABBV-ABT
+XLV,Healthcare,test,ABBV,AMGN,XLV:ABBV-AMGN
+XLV,Healthcare,test,ABBV,BMY,XLV:ABBV-BMY
+XLV,Healthcare,test,ABBV,BSX,XLV:ABBV-BSX
+XLV,Healthcare,test,ABBV,CI,XLV:ABBV-CI
+XLV,Healthcare,test,ABBV,CVS,XLV:ABBV-CVS
+XLV,Healthcare,test,ABBV,DHR,XLV:ABBV-DHR
+XLV,Healthcare,test,ABBV,GILD,XLV:ABBV-GILD
+XLV,Healthcare,test,ABBV,HUM,XLV:ABBV-HUM
+XLV,Healthcare,test,ABBV,ISRG,XLV:ABBV-ISRG
+XLV,Healthcare,test,ABBV,JNJ,XLV:ABBV-JNJ
+XLV,Healthcare,test,ABBV,LLY,XLV:ABBV-LLY
+XLV,Healthcare,test,ABBV,MDT,XLV:ABBV-MDT
+XLV,Healthcare,test,ABBV,MRK,XLV:ABBV-MRK
+XLV,Healthcare,test,ABBV,PFE,XLV:ABBV-PFE
+XLV,Healthcare,test,ABBV,REGN,XLV:ABBV-REGN
+XLV,Healthcare,test,ABBV,SYK,XLV:ABBV-SYK
+XLV,Healthcare,test,ABBV,TMO,XLV:ABBV-TMO
+XLV,Healthcare,test,ABBV,UNH,XLV:ABBV-UNH
+XLV,Healthcare,test,ABT,AMGN,XLV:ABT-AMGN
+XLV,Healthcare,test,ABT,BMY,XLV:ABT-BMY
+XLV,Healthcare,test,ABT,BSX,XLV:ABT-BSX
+XLV,Healthcare,test,ABT,CI,XLV:ABT-CI
+XLV,Healthcare,test,ABT,CVS,XLV:ABT-CVS
+XLV,Healthcare,test,ABT,DHR,XLV:ABT-DHR
+XLV,Healthcare,test,ABT,GILD,XLV:ABT-GILD
+XLV,Healthcare,test,ABT,HUM,XLV:ABT-HUM
+XLV,Healthcare,test,ABT,ISRG,XLV:ABT-ISRG
+XLV,Healthcare,test,ABT,JNJ,XLV:ABT-JNJ
+XLV,Healthcare,test,ABT,LLY,XLV:ABT-LLY
+XLV,Healthcare,test,ABT,MDT,XLV:ABT-MDT
+XLV,Healthcare,test,ABT,MRK,XLV:ABT-MRK
+XLV,Healthcare,test,ABT,PFE,XLV:ABT-PFE
+XLV,Healthcare,test,ABT,REGN,XLV:ABT-REGN
+XLV,Healthcare,test,ABT,SYK,XLV:ABT-SYK
+XLV,Healthcare,test,ABT,TMO,XLV:ABT-TMO
+XLV,Healthcare,test,ABT,UNH,XLV:ABT-UNH
+XLV,Healthcare,test,AMGN,BMY,XLV:AMGN-BMY
+XLV,Healthcare,test,AMGN,BSX,XLV:AMGN-BSX
+XLV,Healthcare,test,AMGN,CI,XLV:AMGN-CI
+XLV,Healthcare,test,AMGN,CVS,XLV:AMGN-CVS
+XLV,Healthcare,test,AMGN,DHR,XLV:AMGN-DHR
+XLV,Healthcare,test,AMGN,GILD,XLV:AMGN-GILD
+XLV,Healthcare,test,AMGN,HUM,XLV:AMGN-HUM
+XLV,Healthcare,test,AMGN,ISRG,XLV:AMGN-ISRG
+XLV,Healthcare,test,AMGN,JNJ,XLV:AMGN-JNJ
+XLV,Healthcare,test,AMGN,LLY,XLV:AMGN-LLY
+XLV,Healthcare,test,AMGN,MDT,XLV:AMGN-MDT
+XLV,Healthcare,test,AMGN,MRK,XLV:AMGN-MRK
+XLV,Healthcare,test,AMGN,PFE,XLV:AMGN-PFE
+XLV,Healthcare,test,AMGN,REGN,XLV:AMGN-REGN
+XLV,Healthcare,test,AMGN,SYK,XLV:AMGN-SYK
+XLV,Healthcare,test,AMGN,TMO,XLV:AMGN-TMO
+XLV,Healthcare,test,AMGN,UNH,XLV:AMGN-UNH
+XLV,Healthcare,test,BMY,BSX,XLV:BMY-BSX
+XLV,Healthcare,test,BMY,CI,XLV:BMY-CI
+XLV,Healthcare,test,BMY,CVS,XLV:BMY-CVS
+XLV,Healthcare,test,BMY,DHR,XLV:BMY-DHR
+XLV,Healthcare,test,BMY,GILD,XLV:BMY-GILD
+XLV,Healthcare,test,BMY,HUM,XLV:BMY-HUM
+XLV,Healthcare,test,BMY,ISRG,XLV:BMY-ISRG
+XLV,Healthcare,test,BMY,JNJ,XLV:BMY-JNJ
+XLV,Healthcare,test,BMY,LLY,XLV:BMY-LLY
+XLV,Healthcare,test,BMY,MDT,XLV:BMY-MDT
+XLV,Healthcare,test,BMY,MRK,XLV:BMY-MRK
+XLV,Healthcare,test,BMY,PFE,XLV:BMY-PFE
+XLV,Healthcare,test,BMY,REGN,XLV:BMY-REGN
+XLV,Healthcare,test,BMY,SYK,XLV:BMY-SYK
+XLV,Healthcare,test,BMY,TMO,XLV:BMY-TMO
+XLV,Healthcare,test,BMY,UNH,XLV:BMY-UNH
+XLV,Healthcare,test,BSX,CI,XLV:BSX-CI
+XLV,Healthcare,test,BSX,CVS,XLV:BSX-CVS
+XLV,Healthcare,test,BSX,DHR,XLV:BSX-DHR
+XLV,Healthcare,test,BSX,GILD,XLV:BSX-GILD
+XLV,Healthcare,test,BSX,HUM,XLV:BSX-HUM
+XLV,Healthcare,test,BSX,ISRG,XLV:BSX-ISRG
+XLV,Healthcare,test,BSX,JNJ,XLV:BSX-JNJ
+XLV,Healthcare,test,BSX,LLY,XLV:BSX-LLY
+XLV,Healthcare,test,BSX,MDT,XLV:BSX-MDT
+XLV,Healthcare,test,BSX,MRK,XLV:BSX-MRK
+XLV,Healthcare,test,BSX,PFE,XLV:BSX-PFE
+XLV,Healthcare,test,BSX,REGN,XLV:BSX-REGN
+XLV,Healthcare,test,BSX,SYK,XLV:BSX-SYK
+XLV,Healthcare,test,BSX,TMO,XLV:BSX-TMO
+XLV,Healthcare,test,BSX,UNH,XLV:BSX-UNH
+XLV,Healthcare,test,CI,CVS,XLV:CI-CVS
+XLV,Healthcare,test,CI,DHR,XLV:CI-DHR
+XLV,Healthcare,test,CI,GILD,XLV:CI-GILD
+XLV,Healthcare,test,CI,HUM,XLV:CI-HUM
+XLV,Healthcare,test,CI,ISRG,XLV:CI-ISRG
+XLV,Healthcare,test,CI,JNJ,XLV:CI-JNJ
+XLV,Healthcare,test,CI,LLY,XLV:CI-LLY
+XLV,Healthcare,test,CI,MDT,XLV:CI-MDT
+XLV,Healthcare,test,CI,MRK,XLV:CI-MRK
+XLV,Healthcare,test,CI,PFE,XLV:CI-PFE
+XLV,Healthcare,test,CI,REGN,XLV:CI-REGN
+XLV,Healthcare,test,CI,SYK,XLV:CI-SYK
+XLV,Healthcare,test,CI,TMO,XLV:CI-TMO
+XLV,Healthcare,test,CI,UNH,XLV:CI-UNH
+XLV,Healthcare,test,CVS,DHR,XLV:CVS-DHR
+XLV,Healthcare,test,CVS,GILD,XLV:CVS-GILD
+XLV,Healthcare,test,CVS,HUM,XLV:CVS-HUM
+XLV,Healthcare,test,CVS,ISRG,XLV:CVS-ISRG
+XLV,Healthcare,test,CVS,JNJ,XLV:CVS-JNJ
+XLV,Healthcare,test,CVS,LLY,XLV:CVS-LLY
+XLV,Healthcare,test,CVS,MDT,XLV:CVS-MDT
+XLV,Healthcare,test,CVS,MRK,XLV:CVS-MRK
+XLV,Healthcare,test,CVS,PFE,XLV:CVS-PFE
+XLV,Healthcare,test,CVS,REGN,XLV:CVS-REGN
+XLV,Healthcare,test,CVS,SYK,XLV:CVS-SYK
+XLV,Healthcare,test,CVS,TMO,XLV:CVS-TMO
+XLV,Healthcare,test,CVS,UNH,XLV:CVS-UNH
+XLV,Healthcare,test,DHR,GILD,XLV:DHR-GILD
+XLV,Healthcare,test,DHR,HUM,XLV:DHR-HUM
+XLV,Healthcare,test,DHR,ISRG,XLV:DHR-ISRG
+XLV,Healthcare,test,DHR,JNJ,XLV:DHR-JNJ
+XLV,Healthcare,test,DHR,LLY,XLV:DHR-LLY
+XLV,Healthcare,test,DHR,MDT,XLV:DHR-MDT
+XLV,Healthcare,test,DHR,MRK,XLV:DHR-MRK
+XLV,Healthcare,test,DHR,PFE,XLV:DHR-PFE
+XLV,Healthcare,test,DHR,REGN,XLV:DHR-REGN
+XLV,Healthcare,test,DHR,SYK,XLV:DHR-SYK
+XLV,Healthcare,test,DHR,TMO,XLV:DHR-TMO
+XLV,Healthcare,test,DHR,UNH,XLV:DHR-UNH
+XLV,Healthcare,test,GILD,HUM,XLV:GILD-HUM
+XLV,Healthcare,test,GILD,ISRG,XLV:GILD-ISRG
+XLV,Healthcare,test,GILD,JNJ,XLV:GILD-JNJ
+XLV,Healthcare,test,GILD,LLY,XLV:GILD-LLY
+XLV,Healthcare,test,GILD,MDT,XLV:GILD-MDT
+XLV,Healthcare,test,GILD,MRK,XLV:GILD-MRK
+XLV,Healthcare,test,GILD,PFE,XLV:GILD-PFE
+XLV,Healthcare,test,GILD,REGN,XLV:GILD-REGN
+XLV,Healthcare,test,GILD,SYK,XLV:GILD-SYK
+XLV,Healthcare,test,GILD,TMO,XLV:GILD-TMO
+XLV,Healthcare,test,GILD,UNH,XLV:GILD-UNH
+XLV,Healthcare,test,HUM,ISRG,XLV:HUM-ISRG
+XLV,Healthcare,test,HUM,JNJ,XLV:HUM-JNJ
+XLV,Healthcare,test,HUM,LLY,XLV:HUM-LLY
+XLV,Healthcare,test,HUM,MDT,XLV:HUM-MDT
+XLV,Healthcare,test,HUM,MRK,XLV:HUM-MRK
+XLV,Healthcare,test,HUM,PFE,XLV:HUM-PFE
+XLV,Healthcare,test,HUM,REGN,XLV:HUM-REGN
+XLV,Healthcare,test,HUM,SYK,XLV:HUM-SYK
+XLV,Healthcare,test,HUM,TMO,XLV:HUM-TMO
+XLV,Healthcare,test,HUM,UNH,XLV:HUM-UNH
+XLV,Healthcare,test,ISRG,JNJ,XLV:ISRG-JNJ
+XLV,Healthcare,test,ISRG,LLY,XLV:ISRG-LLY
+XLV,Healthcare,test,ISRG,MDT,XLV:ISRG-MDT
+XLV,Healthcare,test,ISRG,MRK,XLV:ISRG-MRK
+XLV,Healthcare,test,ISRG,PFE,XLV:ISRG-PFE
+XLV,Healthcare,test,ISRG,REGN,XLV:ISRG-REGN
+XLV,Healthcare,test,ISRG,SYK,XLV:ISRG-SYK
+XLV,Healthcare,test,ISRG,TMO,XLV:ISRG-TMO
+XLV,Healthcare,test,ISRG,UNH,XLV:ISRG-UNH
+XLV,Healthcare,test,JNJ,LLY,XLV:JNJ-LLY
+XLV,Healthcare,test,JNJ,MDT,XLV:JNJ-MDT
+XLV,Healthcare,test,JNJ,MRK,XLV:JNJ-MRK
+XLV,Healthcare,test,JNJ,PFE,XLV:JNJ-PFE
+XLV,Healthcare,test,JNJ,REGN,XLV:JNJ-REGN
+XLV,Healthcare,test,JNJ,SYK,XLV:JNJ-SYK
+XLV,Healthcare,test,JNJ,TMO,XLV:JNJ-TMO
+XLV,Healthcare,test,JNJ,UNH,XLV:JNJ-UNH
+XLV,Healthcare,test,LLY,MDT,XLV:LLY-MDT
+XLV,Healthcare,test,LLY,MRK,XLV:LLY-MRK
+XLV,Healthcare,test,LLY,PFE,XLV:LLY-PFE
+XLV,Healthcare,test,LLY,REGN,XLV:LLY-REGN
+XLV,Healthcare,test,LLY,SYK,XLV:LLY-SYK
+XLV,Healthcare,test,LLY,TMO,XLV:LLY-TMO
+XLV,Healthcare,test,LLY,UNH,XLV:LLY-UNH
+XLV,Healthcare,test,MDT,MRK,XLV:MDT-MRK
+XLV,Healthcare,test,MDT,PFE,XLV:MDT-PFE
+XLV,Healthcare,test,MDT,REGN,XLV:MDT-REGN
+XLV,Healthcare,test,MDT,SYK,XLV:MDT-SYK
+XLV,Healthcare,test,MDT,TMO,XLV:MDT-TMO
+XLV,Healthcare,test,MDT,UNH,XLV:MDT-UNH
+XLV,Healthcare,test,MRK,PFE,XLV:MRK-PFE
+XLV,Healthcare,test,MRK,REGN,XLV:MRK-REGN
+XLV,Healthcare,test,MRK,SYK,XLV:MRK-SYK
+XLV,Healthcare,test,MRK,TMO,XLV:MRK-TMO
+XLV,Healthcare,test,MRK,UNH,XLV:MRK-UNH
+XLV,Healthcare,test,PFE,REGN,XLV:PFE-REGN
+XLV,Healthcare,test,PFE,SYK,XLV:PFE-SYK
+XLV,Healthcare,test,PFE,TMO,XLV:PFE-TMO
+XLV,Healthcare,test,PFE,UNH,XLV:PFE-UNH
+XLV,Healthcare,test,REGN,SYK,XLV:REGN-SYK
+XLV,Healthcare,test,REGN,TMO,XLV:REGN-TMO
+XLV,Healthcare,test,REGN,UNH,XLV:REGN-UNH
+XLV,Healthcare,test,SYK,TMO,XLV:SYK-TMO
+XLV,Healthcare,test,SYK,UNH,XLV:SYK-UNH
+XLV,Healthcare,test,TMO,UNH,XLV:TMO-UNH
+XLY,Consumer Discretionary,test,AMZN,AZO,XLY:AMZN-AZO
+XLY,Consumer Discretionary,test,AMZN,BKNG,XLY:AMZN-BKNG
+XLY,Consumer Discretionary,test,AMZN,CMG,XLY:AMZN-CMG
+XLY,Consumer Discretionary,test,AMZN,DHI,XLY:AMZN-DHI
+XLY,Consumer Discretionary,test,AMZN,F,XLY:AMZN-F
+XLY,Consumer Discretionary,test,AMZN,GM,XLY:AMZN-GM
+XLY,Consumer Discretionary,test,AMZN,HD,XLY:AMZN-HD
+XLY,Consumer Discretionary,test,AMZN,HLT,XLY:AMZN-HLT
+XLY,Consumer Discretionary,test,AMZN,LEN,XLY:AMZN-LEN
+XLY,Consumer Discretionary,test,AMZN,LOW,XLY:AMZN-LOW
+XLY,Consumer Discretionary,test,AMZN,MAR,XLY:AMZN-MAR
+XLY,Consumer Discretionary,test,AMZN,MCD,XLY:AMZN-MCD
+XLY,Consumer Discretionary,test,AMZN,NKE,XLY:AMZN-NKE
+XLY,Consumer Discretionary,test,AMZN,ORLY,XLY:AMZN-ORLY
+XLY,Consumer Discretionary,test,AMZN,RCL,XLY:AMZN-RCL
+XLY,Consumer Discretionary,test,AMZN,SBUX,XLY:AMZN-SBUX
+XLY,Consumer Discretionary,test,AMZN,TJX,XLY:AMZN-TJX
+XLY,Consumer Discretionary,test,AMZN,TSLA,XLY:AMZN-TSLA
+XLY,Consumer Discretionary,test,AMZN,YUM,XLY:AMZN-YUM
+XLY,Consumer Discretionary,test,AZO,BKNG,XLY:AZO-BKNG
+XLY,Consumer Discretionary,test,AZO,CMG,XLY:AZO-CMG
+XLY,Consumer Discretionary,test,AZO,DHI,XLY:AZO-DHI
+XLY,Consumer Discretionary,test,AZO,F,XLY:AZO-F
+XLY,Consumer Discretionary,test,AZO,GM,XLY:AZO-GM
+XLY,Consumer Discretionary,test,AZO,HD,XLY:AZO-HD
+XLY,Consumer Discretionary,test,AZO,HLT,XLY:AZO-HLT
+XLY,Consumer Discretionary,test,AZO,LEN,XLY:AZO-LEN
+XLY,Consumer Discretionary,test,AZO,LOW,XLY:AZO-LOW
+XLY,Consumer Discretionary,test,AZO,MAR,XLY:AZO-MAR
+XLY,Consumer Discretionary,test,AZO,MCD,XLY:AZO-MCD
+XLY,Consumer Discretionary,test,AZO,NKE,XLY:AZO-NKE
+XLY,Consumer Discretionary,test,AZO,ORLY,XLY:AZO-ORLY
+XLY,Consumer Discretionary,test,AZO,RCL,XLY:AZO-RCL
+XLY,Consumer Discretionary,test,AZO,SBUX,XLY:AZO-SBUX
+XLY,Consumer Discretionary,test,AZO,TJX,XLY:AZO-TJX
+XLY,Consumer Discretionary,test,AZO,TSLA,XLY:AZO-TSLA
+XLY,Consumer Discretionary,test,AZO,YUM,XLY:AZO-YUM
+XLY,Consumer Discretionary,test,BKNG,CMG,XLY:BKNG-CMG
+XLY,Consumer Discretionary,test,BKNG,DHI,XLY:BKNG-DHI
+XLY,Consumer Discretionary,test,BKNG,F,XLY:BKNG-F
+XLY,Consumer Discretionary,test,BKNG,GM,XLY:BKNG-GM
+XLY,Consumer Discretionary,test,BKNG,HD,XLY:BKNG-HD
+XLY,Consumer Discretionary,test,BKNG,HLT,XLY:BKNG-HLT
+XLY,Consumer Discretionary,test,BKNG,LEN,XLY:BKNG-LEN
+XLY,Consumer Discretionary,test,BKNG,LOW,XLY:BKNG-LOW
+XLY,Consumer Discretionary,test,BKNG,MAR,XLY:BKNG-MAR
+XLY,Consumer Discretionary,test,BKNG,MCD,XLY:BKNG-MCD
+XLY,Consumer Discretionary,test,BKNG,NKE,XLY:BKNG-NKE
+XLY,Consumer Discretionary,test,BKNG,ORLY,XLY:BKNG-ORLY
+XLY,Consumer Discretionary,test,BKNG,RCL,XLY:BKNG-RCL
+XLY,Consumer Discretionary,test,BKNG,SBUX,XLY:BKNG-SBUX
+XLY,Consumer Discretionary,test,BKNG,TJX,XLY:BKNG-TJX
+XLY,Consumer Discretionary,test,BKNG,TSLA,XLY:BKNG-TSLA
+XLY,Consumer Discretionary,test,BKNG,YUM,XLY:BKNG-YUM
+XLY,Consumer Discretionary,test,CMG,DHI,XLY:CMG-DHI
+XLY,Consumer Discretionary,test,CMG,F,XLY:CMG-F
+XLY,Consumer Discretionary,test,CMG,GM,XLY:CMG-GM
+XLY,Consumer Discretionary,test,CMG,HD,XLY:CMG-HD
+XLY,Consumer Discretionary,test,CMG,HLT,XLY:CMG-HLT
+XLY,Consumer Discretionary,test,CMG,LEN,XLY:CMG-LEN
+XLY,Consumer Discretionary,test,CMG,LOW,XLY:CMG-LOW
+XLY,Consumer Discretionary,test,CMG,MAR,XLY:CMG-MAR
+XLY,Consumer Discretionary,test,CMG,MCD,XLY:CMG-MCD
+XLY,Consumer Discretionary,test,CMG,NKE,XLY:CMG-NKE
+XLY,Consumer Discretionary,test,CMG,ORLY,XLY:CMG-ORLY
+XLY,Consumer Discretionary,test,CMG,RCL,XLY:CMG-RCL
+XLY,Consumer Discretionary,test,CMG,SBUX,XLY:CMG-SBUX
+XLY,Consumer Discretionary,test,CMG,TJX,XLY:CMG-TJX
+XLY,Consumer Discretionary,test,CMG,TSLA,XLY:CMG-TSLA
+XLY,Consumer Discretionary,test,CMG,YUM,XLY:CMG-YUM
+XLY,Consumer Discretionary,test,DHI,F,XLY:DHI-F
+XLY,Consumer Discretionary,test,DHI,GM,XLY:DHI-GM
+XLY,Consumer Discretionary,test,DHI,HD,XLY:DHI-HD
+XLY,Consumer Discretionary,test,DHI,HLT,XLY:DHI-HLT
+XLY,Consumer Discretionary,test,DHI,LEN,XLY:DHI-LEN
+XLY,Consumer Discretionary,test,DHI,LOW,XLY:DHI-LOW
+XLY,Consumer Discretionary,test,DHI,MAR,XLY:DHI-MAR
+XLY,Consumer Discretionary,test,DHI,MCD,XLY:DHI-MCD
+XLY,Consumer Discretionary,test,DHI,NKE,XLY:DHI-NKE
+XLY,Consumer Discretionary,test,DHI,ORLY,XLY:DHI-ORLY
+XLY,Consumer Discretionary,test,DHI,RCL,XLY:DHI-RCL
+XLY,Consumer Discretionary,test,DHI,SBUX,XLY:DHI-SBUX
+XLY,Consumer Discretionary,test,DHI,TJX,XLY:DHI-TJX
+XLY,Consumer Discretionary,test,DHI,TSLA,XLY:DHI-TSLA
+XLY,Consumer Discretionary,test,DHI,YUM,XLY:DHI-YUM
+XLY,Consumer Discretionary,test,F,GM,XLY:F-GM
+XLY,Consumer Discretionary,test,F,HD,XLY:F-HD
+XLY,Consumer Discretionary,test,F,HLT,XLY:F-HLT
+XLY,Consumer Discretionary,test,F,LEN,XLY:F-LEN
+XLY,Consumer Discretionary,test,F,LOW,XLY:F-LOW
+XLY,Consumer Discretionary,test,F,MAR,XLY:F-MAR
+XLY,Consumer Discretionary,test,F,MCD,XLY:F-MCD
+XLY,Consumer Discretionary,test,F,NKE,XLY:F-NKE
+XLY,Consumer Discretionary,test,F,ORLY,XLY:F-ORLY
+XLY,Consumer Discretionary,test,F,RCL,XLY:F-RCL
+XLY,Consumer Discretionary,test,F,SBUX,XLY:F-SBUX
+XLY,Consumer Discretionary,test,F,TJX,XLY:F-TJX
+XLY,Consumer Discretionary,test,F,TSLA,XLY:F-TSLA
+XLY,Consumer Discretionary,test,F,YUM,XLY:F-YUM
+XLY,Consumer Discretionary,test,GM,HD,XLY:GM-HD
+XLY,Consumer Discretionary,test,GM,HLT,XLY:GM-HLT
+XLY,Consumer Discretionary,test,GM,LEN,XLY:GM-LEN
+XLY,Consumer Discretionary,test,GM,LOW,XLY:GM-LOW
+XLY,Consumer Discretionary,test,GM,MAR,XLY:GM-MAR
+XLY,Consumer Discretionary,test,GM,MCD,XLY:GM-MCD
+XLY,Consumer Discretionary,test,GM,NKE,XLY:GM-NKE
+XLY,Consumer Discretionary,test,GM,ORLY,XLY:GM-ORLY
+XLY,Consumer Discretionary,test,GM,RCL,XLY:GM-RCL
+XLY,Consumer Discretionary,test,GM,SBUX,XLY:GM-SBUX
+XLY,Consumer Discretionary,test,GM,TJX,XLY:GM-TJX
+XLY,Consumer Discretionary,test,GM,TSLA,XLY:GM-TSLA
+XLY,Consumer Discretionary,test,GM,YUM,XLY:GM-YUM
+XLY,Consumer Discretionary,test,HD,HLT,XLY:HD-HLT
+XLY,Consumer Discretionary,test,HD,LEN,XLY:HD-LEN
+XLY,Consumer Discretionary,test,HD,LOW,XLY:HD-LOW
+XLY,Consumer Discretionary,test,HD,MAR,XLY:HD-MAR
+XLY,Consumer Discretionary,test,HD,MCD,XLY:HD-MCD
+XLY,Consumer Discretionary,test,HD,NKE,XLY:HD-NKE
+XLY,Consumer Discretionary,test,HD,ORLY,XLY:HD-ORLY
+XLY,Consumer Discretionary,test,HD,RCL,XLY:HD-RCL
+XLY,Consumer Discretionary,test,HD,SBUX,XLY:HD-SBUX
+XLY,Consumer Discretionary,test,HD,TJX,XLY:HD-TJX
+XLY,Consumer Discretionary,test,HD,TSLA,XLY:HD-TSLA
+XLY,Consumer Discretionary,test,HD,YUM,XLY:HD-YUM
+XLY,Consumer Discretionary,test,HLT,LEN,XLY:HLT-LEN
+XLY,Consumer Discretionary,test,HLT,LOW,XLY:HLT-LOW
+XLY,Consumer Discretionary,test,HLT,MAR,XLY:HLT-MAR
+XLY,Consumer Discretionary,test,HLT,MCD,XLY:HLT-MCD
+XLY,Consumer Discretionary,test,HLT,NKE,XLY:HLT-NKE
+XLY,Consumer Discretionary,test,HLT,ORLY,XLY:HLT-ORLY
+XLY,Consumer Discretionary,test,HLT,RCL,XLY:HLT-RCL
+XLY,Consumer Discretionary,test,HLT,SBUX,XLY:HLT-SBUX
+XLY,Consumer Discretionary,test,HLT,TJX,XLY:HLT-TJX
+XLY,Consumer Discretionary,test,HLT,TSLA,XLY:HLT-TSLA
+XLY,Consumer Discretionary,test,HLT,YUM,XLY:HLT-YUM
+XLY,Consumer Discretionary,test,LEN,LOW,XLY:LEN-LOW
+XLY,Consumer Discretionary,test,LEN,MAR,XLY:LEN-MAR
+XLY,Consumer Discretionary,test,LEN,MCD,XLY:LEN-MCD
+XLY,Consumer Discretionary,test,LEN,NKE,XLY:LEN-NKE
+XLY,Consumer Discretionary,test,LEN,ORLY,XLY:LEN-ORLY
+XLY,Consumer Discretionary,test,LEN,RCL,XLY:LEN-RCL
+XLY,Consumer Discretionary,test,LEN,SBUX,XLY:LEN-SBUX
+XLY,Consumer Discretionary,test,LEN,TJX,XLY:LEN-TJX
+XLY,Consumer Discretionary,test,LEN,TSLA,XLY:LEN-TSLA
+XLY,Consumer Discretionary,test,LEN,YUM,XLY:LEN-YUM
+XLY,Consumer Discretionary,test,LOW,MAR,XLY:LOW-MAR
+XLY,Consumer Discretionary,test,LOW,MCD,XLY:LOW-MCD
+XLY,Consumer Discretionary,test,LOW,NKE,XLY:LOW-NKE
+XLY,Consumer Discretionary,test,LOW,ORLY,XLY:LOW-ORLY
+XLY,Consumer Discretionary,test,LOW,RCL,XLY:LOW-RCL
+XLY,Consumer Discretionary,test,LOW,SBUX,XLY:LOW-SBUX
+XLY,Consumer Discretionary,test,LOW,TJX,XLY:LOW-TJX
+XLY,Consumer Discretionary,test,LOW,TSLA,XLY:LOW-TSLA
+XLY,Consumer Discretionary,test,LOW,YUM,XLY:LOW-YUM
+XLY,Consumer Discretionary,test,MAR,MCD,XLY:MAR-MCD
+XLY,Consumer Discretionary,test,MAR,NKE,XLY:MAR-NKE
+XLY,Consumer Discretionary,test,MAR,ORLY,XLY:MAR-ORLY
+XLY,Consumer Discretionary,test,MAR,RCL,XLY:MAR-RCL
+XLY,Consumer Discretionary,test,MAR,SBUX,XLY:MAR-SBUX
+XLY,Consumer Discretionary,test,MAR,TJX,XLY:MAR-TJX
+XLY,Consumer Discretionary,test,MAR,TSLA,XLY:MAR-TSLA
+XLY,Consumer Discretionary,test,MAR,YUM,XLY:MAR-YUM
+XLY,Consumer Discretionary,test,MCD,NKE,XLY:MCD-NKE
+XLY,Consumer Discretionary,test,MCD,ORLY,XLY:MCD-ORLY
+XLY,Consumer Discretionary,test,MCD,RCL,XLY:MCD-RCL
+XLY,Consumer Discretionary,test,MCD,SBUX,XLY:MCD-SBUX
+XLY,Consumer Discretionary,test,MCD,TJX,XLY:MCD-TJX
+XLY,Consumer Discretionary,test,MCD,TSLA,XLY:MCD-TSLA
+XLY,Consumer Discretionary,test,MCD,YUM,XLY:MCD-YUM
+XLY,Consumer Discretionary,test,NKE,ORLY,XLY:NKE-ORLY
+XLY,Consumer Discretionary,test,NKE,RCL,XLY:NKE-RCL
+XLY,Consumer Discretionary,test,NKE,SBUX,XLY:NKE-SBUX
+XLY,Consumer Discretionary,test,NKE,TJX,XLY:NKE-TJX
+XLY,Consumer Discretionary,test,NKE,TSLA,XLY:NKE-TSLA
+XLY,Consumer Discretionary,test,NKE,YUM,XLY:NKE-YUM
+XLY,Consumer Discretionary,test,ORLY,RCL,XLY:ORLY-RCL
+XLY,Consumer Discretionary,test,ORLY,SBUX,XLY:ORLY-SBUX
+XLY,Consumer Discretionary,test,ORLY,TJX,XLY:ORLY-TJX
+XLY,Consumer Discretionary,test,ORLY,TSLA,XLY:ORLY-TSLA
+XLY,Consumer Discretionary,test,ORLY,YUM,XLY:ORLY-YUM
+XLY,Consumer Discretionary,test,RCL,SBUX,XLY:RCL-SBUX
+XLY,Consumer Discretionary,test,RCL,TJX,XLY:RCL-TJX
+XLY,Consumer Discretionary,test,RCL,TSLA,XLY:RCL-TSLA
+XLY,Consumer Discretionary,test,RCL,YUM,XLY:RCL-YUM
+XLY,Consumer Discretionary,test,SBUX,TJX,XLY:SBUX-TJX
+XLY,Consumer Discretionary,test,SBUX,TSLA,XLY:SBUX-TSLA
+XLY,Consumer Discretionary,test,SBUX,YUM,XLY:SBUX-YUM
+XLY,Consumer Discretionary,test,TJX,TSLA,XLY:TJX-TSLA
+XLY,Consumer Discretionary,test,TJX,YUM,XLY:TJX-YUM
+XLY,Consumer Discretionary,test,TSLA,YUM,XLY:TSLA-YUM

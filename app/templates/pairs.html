@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% block title %}Top Pairs — Pair Selection Results{% endblock %}
+{% block content %}
+<h1 class="page-title">Top out-of-sample pairs</h1>
+
+<div class="explain-box">
+  <h3>What is a pair?</h3>
+  <p class="muted" style="margin:0">
+    A <strong>pair</strong> is two stocks from the same ETF universe, traded as a spread: when the spread is stretched vs. its rolling mean,
+    the strategy takes offsetting long/short legs expecting mean reversion. Metrics below describe how that behaved in the OOS backtest.
+  </p>
+</div>
+
+<div class="how-read">
+  <h3>How to read the metrics</h3>
+  <ul class="muted" style="margin:0;padding-left:1.2rem">
+    <li><strong>Sharpe</strong> — risk-adjusted return per unit of volatility (higher is better).</li>
+    <li><strong>Total return</strong> — cumulative P&amp;L of the spread strategy over OOS.</li>
+    <li><strong>Max drawdown</strong> — worst peak-to-trough loss (closer to zero is better).</li>
+    <li><strong>Hit rate</strong> — fraction of trades that closed with a gain.</li>
+    <li><strong>n_trades</strong> — number of completed round trips.</li>
+  </ul>
+</div>
+
+<div class="method-box">
+  <p class="muted" style="margin:0">
+    <strong>Duplicate pairs:</strong> the same <code>pair_id</code> may appear under multiple methods because several selection rules
+    can surface the same opportunity. The “unique” table keeps one row per pair (best Sharpe).
+  </p>
+</div>
+
+<h2 class="section-heading-main">Charts</h2>
+<div class="chart-stack">
+  <div>
+    <p class="chart-note">Best deduplicated pair opportunities by Sharpe.</p>
+    {% if chart_top_unique %}
+    <div class="chart-card wide">{{ chart_top_unique|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Run <code>python main.py</code> to build <code>top_15_unique_oos_pairs_by_sharpe.csv</code>.</p>
+    {% endif %}
+  </div>
+  <div>
+    <p class="chart-note">Pair-level risk/reward map; inspect points in hover for pair identity and trade count.</p>
+    {% if chart_pair_scatter %}
+    <div class="chart-card wide">{{ chart_pair_scatter|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Pair-level scatter needs <code>oos_results_all_methods.csv</code>.</p>
+    {% endif %}
+  </div>
+</div>
+<div class="chart-grid-two">
+  <div>
+    <p class="chart-note">Distribution of completed trades per pair in OOS results.</p>
+    {% if chart_trade_count %}
+    <div class="chart-card compact">{{ chart_trade_count|safe }}</div>
+    {% else %}
+    <p class="chart-fallback muted">Trade count chart needs OOS pair results with <code>n_trades</code>.</p>
+    {% endif %}
+  </div>
+</div>
+
+<h2 class="section-heading-main">Tables</h2>
+<p class="muted section-sub">Expand a section to view formatted rows (Sharpe to 2 decimals, returns and drawdowns as percentages).</p>
+
+<details class="table-details" {% if rows_method %}open{% endif %}>
+  <summary>Top method-selected rows (by Sharpe)</summary>
+  {% if not rows_method %}
+  <p class="alert" style="margin:1rem">No data — run the pipeline or check <code>top_15_oos_pairs_by_sharpe.csv</code>.</p>
+  {% else %}
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr>{% for c in cols_method %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in rows_method %}
+        <tr>{% for c in cols_method %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if trunc_method %}
+  <p class="small muted" style="padding:0 1rem 1rem">Showing top {{ rows_method|length }} rows. Full results: CSV files under <code>results/tables/</code>.</p>
+  {% endif %}
+  {% endif %}
+</details>
+
+<details class="table-details">
+  <summary>Top unique pairs (deduplicated)</summary>
+  {% if not rows_unique %}
+  <p class="alert" style="margin:1rem">No data — check <code>top_15_unique_oos_pairs_by_sharpe.csv</code>.</p>
+  {% else %}
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr>{% for c in cols_unique %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in rows_unique %}
+        <tr>{% for c in cols_unique %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if trunc_unique %}
+  <p class="small muted" style="padding:0 1rem 1rem">Showing top {{ rows_unique|length }} rows. Full results in CSVs.</p>
+  {% endif %}
+  {% endif %}
+</details>
+{% endblock %}

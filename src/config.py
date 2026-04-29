@@ -1,0 +1,13 @@
+"""Global configuration constants for dates, trading rules, and horizons."""
+
+START_DATE = "2015-01-01"
+END_DATE = "2026-04-01"
+TRAIN_END_DATE = "2020-12-31"
+VALIDATION_END_DATE = "2023-12-31"
+
+TRANSACTION_COST_BPS = 5
+ENTRY_Z = 2.0
+EXIT_Z = 0.25
+STOP_Z = 3.0
+LOOKBACK_DAYS = 252
+HOLDING_PERIOD_DAYS = 63

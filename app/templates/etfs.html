@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}ETF Breakdown — Pair Selection Results{% endblock %}
+{% block content %}
+<h1 class="page-title">ETF × method breakdown</h1>
+
+<div class="explain-box">
+  <h3>Why ETFs?</h3>
+  <p class="muted" style="margin:0">
+    ETFs define economically similar universes. That helps control broad market and sector effects so pair spreads reflect more
+    <em>idiosyncratic</em> co-movement and mean-reversion behavior within a peer group.
+  </p>
+</div>
+
+<div class="method-box">
+  <h3 style="margin-top:0;font-size:1rem">Train vs test ETFs</h3>
+  <p class="muted" style="margin:0">
+    <strong>Train:</strong> XLK, XLF, XLE — used during model development and validation-style labeling.<br>
+    <strong>Test:</strong> XLV, XLY, XLI — held out for OOS evaluation to see whether signals generalize across sectors.
+  </p>
+</div>
+
+<div class="how-read">
+  <h3>How to read the heatmap</h3>
+  <p class="muted" style="margin:0">
+    Each cell is average OOS Sharpe for pairs in that ETF bucket under that selection method. Darker blue usually means stronger average risk-adjusted performance
+    in this experiment (subject to sample size).
+  </p>
+</div>
+
+<h2 class="section-heading-main">ETF × method Sharpe heatmap</h2>
+{% if chart_etf_heatmap %}
+<div class="chart-stack">
+  <div>
+    <p class="chart-note">Heat intensity shows average Sharpe for each ETF and selection method combination.</p>
+    <div class="chart-card wide" style="margin-bottom:1.25rem">{{ chart_etf_heatmap|safe }}</div>
+  </div>
+</div>
+{% else %}
+<p class="chart-fallback muted">Run <code>python main.py</code> first to populate <code>final_etf_method_comparison.csv</code> for the heatmap.</p>
+{% endif %}
+
+<div class="interpret-block">
+  <strong>Interpretation</strong>
+  <p class="muted" style="margin:0.5rem 0 0">
+    ETFs with consistently higher row averages (across methods) were “easier” for this simple spread rule in the OOS window; cooler rows were harder.
+    If ML cells look strong on <em>test</em> ETFs (XLV, XLY, XLI) and not only train names, that suggests some cross-sector generalization of the ranking signal—always subject to limited history and no live slippage.
+  </p>
+</div>
+
+<p class="muted">Filter the table by ETF using the links below or <code>?etf=XLK</code> in the URL.</p>
+
+{% if etf_list %}
+<nav class="etf-pills" aria-label="ETF filter">
+  <a href="{{ url_for('etfs') }}" class="pill {% if not active_etf %}pill-active{% endif %}">All</a>
+  {% for e in etf_list %}
+  <a href="{{ url_for('etfs', etf=e) }}" class="pill {% if active_etf == e %}pill-active{% endif %}">{{ e }}</a>
+  {% endfor %}
+</nav>
+{% endif %}
+
+{% if active_etf %}
+<p>Showing rows for <strong>{{ active_etf }}</strong>. <a href="{{ url_for('etfs') }}">Clear filter</a></p>
+{% endif %}
+
+{% if not rows %}
+<p class="alert">No ETF/method data loaded.</p>
+{% else %}
+<div class="table-wrap">
+  <table class="data-table">
+    <thead>
+      <tr>{% for c in columns %}<th>{{ c }}</th>{% endfor %}</tr>
+    </thead>
+    <tbody>
+      {% for row in rows %}
+      <tr>{% for c in columns %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% if table_truncated %}
+<p class="small muted">Showing top {{ rows|length }} rows. Full results: <code>results/tables/final_etf_method_comparison.csv</code>.</p>
+{% endif %}
+<p class="small muted">Source: <code>final_etf_method_comparison.csv</code></p>
+{% endif %}
+{% endblock %}

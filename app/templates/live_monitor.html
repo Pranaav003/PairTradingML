@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Live Monitor — Strategy Lab{% endblock %}
+{% block content %}
+<h1 class="page-title">Live Signal Monitor</h1>
+
+<p class="disclaimer">
+  <strong>Disclaimer:</strong> This is not live brokerage execution. It is a research signal monitor using delayed/public market data.
+  It is not financial advice.
+</p>
+
+{% if live_error %}
+<p class="alert alert-warn">{{ live_error }}</p>
+{% endif %}
+
+{% if pair_options %}
+<form class="pair-form" method="get" action="{{ url_for('live_monitor') }}">
+  <label class="form-label" for="pair_id">Select pair</label>
+  <select class="select-dark" name="pair_id" id="pair_id" data-autosubmit>
+    {% for o in pair_options %}
+    <option value="{{ o.pair_id }}" {% if o.pair_id|string == selected_pair_id|string %}selected{% endif %}>
+      {{ o.pair_id }} — {{ o.ticker_1 }}/{{ o.ticker_2 }} ({{ o.method }})
+    </option>
+    {% endfor %}
+  </select>
+  <label class="form-label" for="lookback" style="margin-top:0.8rem">Lookback window (days)</label>
+  <input class="select-dark" type="number" min="60" max="504" step="1" id="lookback" name="lookback" value="{{ lookback }}">
+  <noscript><button type="submit" class="btn btn-primary" style="margin-top:0.8rem">Update</button></noscript>
+</form>
+{% endif %}
+
+<section class="metric-grid">
+  <div class="metric-card"><span class="metric-label">Latest date</span><p class="metric-value">{{ live.latest_date }}</p></div>
+  <div class="metric-card"><span class="metric-label">{{ ticker_1 }} latest</span><p class="metric-value">{{ live.latest_px1 }}</p></div>
+  <div class="metric-card"><span class="metric-label">{{ ticker_2 }} latest</span><p class="metric-value">{{ live.latest_px2 }}</p></div>
+  <div class="metric-card"><span class="metric-label">Hedge beta</span><p class="metric-value">{{ live.beta }}</p></div>
+  <div class="metric-card"><span class="metric-label">Latest spread</span><p class="metric-value">{{ live.latest_spread }}</p></div>
+  <div class="metric-card"><span class="metric-label">Latest z-score</span><p class="metric-value">{{ live.latest_zscore }}</p></div>
+</section>
+
+<div class="live-signal-card signal-{{ live.signal_type }}">
+  <h2>Current signal</h2>
+  <p>{{ live.signal }}</p>
+</div>
+
+<div class="chart-stack">
+  {% if chart_prices_html %}
+  <div>
+    <p class="chart-note">Recent normalized price behavior (rebased to 100).</p>
+    <div class="chart-card wide">{{ chart_prices_html|safe }}</div>
+  </div>
+  {% endif %}
+  {% if chart_zscore_html %}
+  <div>
+    <p class="chart-note">Recent z-score with strategy thresholds and latest signal marker.</p>
+    <div class="chart-card wide">{{ chart_zscore_html|safe }}</div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

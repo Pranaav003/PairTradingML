@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}Pair Explorer — Strategy Lab{% endblock %}
+{% block content %}
+<h1 class="page-title">Pair Explorer</h1>
+
+<p class="disclaimer">
+  <strong>Disclaimer:</strong> Profitability is not live trading P&amp;L. It is a backtested strategy view
+  using saved historical prices and the same z-score trading rules used in the project. No broker
+  connectivity; no orders are placed.
+</p>
+
+{% if explorer_error %}
+<p class="alert alert-warn">{{ explorer_error }}</p>
+{% endif %}
+
+{% if pair_options %}
+<form class="pair-form" method="get" action="{{ url_for('pair_explorer') }}" id="pair-form">
+  <label class="form-label" for="pair_id">Select pair</label>
+  <select class="select-dark" name="pair_id" id="pair_id" data-autosubmit>
+    {% for o in pair_options %}
+    <option value="{{ o.pair_id }}" {% if o.pair_id|string == selected_pair_id|string %}selected{% endif %}>
+      {{ o.pair_id }} — {{ o.ticker_1 }}/{{ o.ticker_2 }} ({{ o.etf }})
+    </option>
+    {% endfor %}
+  </select>
+  <noscript><button type="submit" class="btn btn-primary">Load</button></noscript>
+</form>
+{% endif %}
+
+{% if meta.pair_id %}
+<section class="meta-strip card">
+  <div><span class="meta-k">pair_id</span> <span class="meta-v">{{ meta.pair_id }}</span></div>
+  <div><span class="meta-k">ETF</span> <span class="meta-v">{{ meta.etf }}</span></div>
+  <div><span class="meta-k">Method</span> <span class="meta-v">{{ meta.method }}</span></div>
+  <div><span class="meta-k">Tickers</span> <span class="meta-v">{{ meta.ticker_1 }} / {{ meta.ticker_2 }}</span></div>
+  <div><span class="meta-k">Sharpe (CSV)</span> <span class="meta-v">{{ meta.sharpe_csv }}</span></div>
+  <div><span class="meta-k">Total return (CSV)</span> <span class="meta-v">{{ meta.total_return_csv }}</span></div>
+</section>
+
+<section class="card-grid metrics-explorer">
+  <div class="card card-metric"><h3>Sharpe (full-sample BT)</h3><p class="metric accent">{{ metrics.sharpe }}</p></div>
+  <div class="card card-metric"><h3>Total return</h3><p class="metric">{{ metrics.total_return }}</p></div>
+  <div class="card card-metric"><h3>Max drawdown</h3><p class="metric neg">{{ metrics.max_drawdown }}</p></div>
+  <div class="card card-metric"><h3>Trades</h3><p class="metric">{{ metrics.n_trades }}</p></div>
+  <div class="card card-metric"><h3>Hit rate</h3><p class="metric">{{ metrics.hit_rate }}</p></div>
+  <div class="card card-metric"><h3>Avg holding days</h3><p class="metric">{{ metrics.avg_holding_days }}</p></div>
+</section>
+
+{% if sharpe_interpret %}
+<div class="interpret-block">
+  <strong>Summary</strong>
+  <p class="muted" style="margin:0.35rem 0 0">{{ sharpe_interpret }}</p>
+</div>
+{% endif %}
+
+<div class="signal-card">
+  <h3>Strategy signal logic (spread z-score)</h3>
+  <ul>
+    <li><strong>z &gt; +2:</strong> short <code>{{ meta.ticker_1 }}</code>, long <code>{{ meta.ticker_2 }}</code> (hedge leg).</li>
+    <li><strong>z &lt; −2:</strong> long <code>{{ meta.ticker_1 }}</code>, short <code>{{ meta.ticker_2 }}</code>.</li>
+    <li><strong>|z| &lt; 0.25:</strong> exit to flat.</li>
+    <li><strong>|z| &gt; 3:</strong> stop out (risk cut).</li>
+  </ul>
+</div>
+
+<div class="chart-stack">
+  {% if chart_prices_html %}
+  <div>
+    <p class="chart-note"><strong>Normalized price chart</strong> — shows whether the two stocks historically moved together after rescaling both to 100.</p>
+    <div class="chart-card wide">{{ chart_prices_html|safe }}</div>
+  </div>
+  {% endif %}
+  {% if chart_zscore_html %}
+  <div>
+    <p class="chart-note"><strong>Spread z-score</strong> — measures how far the pair’s spread has diverged from its rolling average. Trades enter near ±2 and exit near 0.</p>
+    <div class="chart-card wide">{{ chart_zscore_html|safe }}</div>
+  </div>
+  {% endif %}
+  {% if chart_equity_html %}
+  <div>
+    <p class="chart-note"><strong>Equity curve</strong> — cumulative backtested P&amp;L from applying the spread-reversion trading rule.</p>
+    <div class="chart-card wide">{{ chart_equity_html|safe }}</div>
+  </div>
+  {% endif %}
+</div>
+
+{% if trade_rows %}
+<h2 class="section-heading">Trade table</h2>
+<p class="muted small" style="margin-top:-0.5rem">Each row is one completed round trip. Trades are shown newest to oldest.</p>
+<div class="table-wrap">
+  <table class="data-table">
+    <thead><tr>{% for c in trade_columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for row in trade_rows %}
+      <tr>{% for c in trade_columns %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<p class="muted small">No completed trades for this pair in the backtest window.</p>
+{% endif %}
+{% endif %}
+{% endblock %}

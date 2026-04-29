@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+{% block title %}ML Picks — Pair Selection Results{% endblock %}
+{% block content %}
+<h1 class="page-title">Machine learning pair ranking</h1>
+
+<div class="explain-box">
+  <h3>What the model learns</h3>
+  <p class="muted" style="margin:0">
+    The model learns a mapping from <strong>pair-level features</strong> (measured before OOS) to a binary label of “successful vs not”
+    based on <em>validation-period</em> trading performance. At scoring time it outputs <code>ml_score</code>, treated only as a rank
+    within candidates—not a price forecast.
+  </p>
+</div>
+
+<div class="how-read">
+  <h3>Features used (examples)</h3>
+  <ul class="muted" style="margin:0;padding-left:1.2rem">
+    <li>Correlation between returns</li>
+    <li>Distance between normalized price paths</li>
+    <li>Cointegration p-value</li>
+    <li>Half-life of mean reversion</li>
+    <li>Spread volatility</li>
+    <li>Mean crossings of the spread</li>
+  </ul>
+</div>
+
+<div class="method-box">
+  <h3 style="margin-top:0;font-size:1rem">Labels</h3>
+  <p class="muted" style="margin:0">
+    Pairs were labeled using validation-period performance. The model then scored pairs before the OOS test window—so OOS P&amp;L is not used for training.
+  </p>
+</div>
+
+<div class="why-box">
+  <h3>Important clarification</h3>
+  <p class="muted" style="margin:0">
+    The ML model is <strong>not</strong> predicting tomorrow’s stock price. It ranks <em>pair quality</em> relative to other candidates in the same universe.
+  </p>
+</div>
+
+<div class="explain-box">
+  <h3>How ML affects the strategy</h3>
+  <p class="muted" style="margin:0">
+    ML changes <strong>which pairs</strong> enter the portfolio, not the trading rule. The z-score entry and exit thresholds are unchanged.
+    That isolates whether smarter pair selection improves performance versus hand-built screens.
+  </p>
+</div>
+
+<h2 class="section-heading-main">Charts</h2>
+<div class="chart-stack">
+  <div>
+    <p class="chart-note">Distribution of model scores across candidate pairs.</p>
+    {% if chart_ml_hist %}
+    <div class="chart-card wide">{{ chart_ml_hist|safe }}</div>
+    <p class="chart-caption">Uses <code>ml_scored_pairs.csv</code> when present; otherwise scores from <code>ml_selected_pairs.csv</code>.</p>
+    {% else %}
+    <p class="chart-fallback muted">Run <code>python main.py</code> to produce ML score columns for the histogram.</p>
+    {% endif %}
+  </div>
+  <div>
+    <p class="chart-note">Highest-ranked selected pairs by ML score.</p>
+    {% if chart_ml_top_scores %}
+    <div class="chart-card wide">{{ chart_ml_top_scores|safe }}</div>
+    <p class="chart-caption">Highest <code>ml_score</code> rows from the ML-selected pair list.</p>
+    {% else %}
+    <p class="chart-fallback muted">Top-score bar chart needs <code>ml_selected_pairs.csv</code> with <code>ml_score</code>.</p>
+    {% endif %}
+  </div>
+</div>
+
+{% if rows_ml_oos %}
+<h2 class="section-heading-main">ML-selected pairs — OOS backtest rows</h2>
+<p class="muted section-sub">Subset of <code>oos_results_all_methods.csv</code> where <code>method == ml</code> and <code>pair_id</code> is in the ML selection file.</p>
+<div class="table-wrap">
+  <table class="data-table">
+    <thead><tr>{% for c in columns_ml_oos %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for row in rows_ml_oos %}
+      <tr>{% for c in columns_ml_oos %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% if table_truncated_ml_oos %}
+<p class="small muted">Showing top {{ rows_ml_oos|length }} rows. Full OOS table: <code>oos_results_all_methods.csv</code>.</p>
+{% endif %}
+{% endif %}
+
+<section class="section-block">
+  <h2 class="section-heading-main">Top by <code>ml_score</code></h2>
+  {% if not rows_top %}
+  <p class="alert">No ML selection data.</p>
+  {% else %}
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr>{% for c in columns_top %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in rows_top %}
+        <tr>{% for c in columns_top %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+</section>
+
+<section class="section-block">
+  <h2 class="section-heading-main">All ML-selected pairs</h2>
+  {% if not rows_all %}
+  <p class="alert">No rows in <code>ml_selected_pairs.csv</code>.</p>
+  {% else %}
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr>{% for c in columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in rows_all %}
+        <tr>{% for c in columns %}<td>{{ row[c] }}</td>{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if table_truncated_all %}
+  <p class="small muted">Showing top {{ rows_all|length }} rows. Full file: <code>results/tables/ml_selected_pairs.csv</code>.</p>
+  {% endif %}
+  {% endif %}
+  <p class="small muted">Source: <code>ml_selected_pairs.csv</code></p>
+</section>
+{% endblock %}
